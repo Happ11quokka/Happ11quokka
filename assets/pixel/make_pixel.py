@@ -68,24 +68,26 @@ def text(x, y, s, size, fill, bold=False, anchor="start", shadow=None, extra="")
 
 # ── sprites (original) ─────────────────────────────────────
 QUOKKA = [
-    "...oo......oo...",
-    "..obbo....obbo..",
-    "..obpboooobpbo..",
-    "..obbbbbbbbbbo..",
-    ".obbbbbbbbbbbbo.",
-    ".obbebbbbbbebbo.",
-    ".obbebbbbbbebbo.",
-    ".obpbllnnllbpbo.",
-    ".obbllllllllbbo.",
-    "..obllollollbo..",
-    "..obbllooollbbo.",
-    "...obbbbbbbbo...",
-    "..obbllllllbbo..",
-    "..obllllllllbo..",
-    "..obbllllllbbo..",
-    "..oobbo..obboo..",
+    "...oo....oo...",
+    "..olloooollo..",
+    "..olbbbbbblo..",
+    "..obbbbbbbbo..",
+    "..obbbbbbbbo..",
+    ".obbbbbbbbbbo.",
+    ".obbbebbebbbo.",
+    "obppbboobbppbo",
+    "obppolooloppbo",
+    "obbbloppolbbbo",
+    "obbbbloolbbbbo",
+    ".obbbbbbbbbbo.",
+    "..obbbggGbbo..",
+    "...bbogGobb...",
+    "..obllgGllbo..",
+    "..obbllllbbo..",
+    "..oobboobboo..",
 ]
-QUOKKA_C = {"o": "#3B2414", "b": "#A9713F", "l": "#EBC9A0", "p": "#F2A0A0", "e": "#1B1B1B", "n": "#3B2414"}
+QUOKKA_C = {"o": "#3B2414", "b": "#A97140", "l": "#EBC9A0", "p": "#F2A0A0", "e": "#1B1B1B", "n": "#3B2414",
+            "g": "#51A32E", "G": "#72BC50"}
 
 BIRD = [
     "....oooo....",
@@ -231,7 +233,7 @@ def header():
     body.append(ground(W, 252, 68))
     body.append(text(600, 104, title, 66, "#FFFFFF", bold=True, anchor="middle", shadow=NAVY))
     body.append(text(600, 146, sub, 22, "#FFFFFF", anchor="middle", shadow=NAVY))
-    body.append(bob(sprite(QUOKKA, QUOKKA_C, 6, 150, 252 - 16 * 6)))
+    body.append(bob(sprite(QUOKKA, QUOKKA_C, 6, 162, 252 - 17 * 6)))
     # speech bubble
     body.append(pixel_frame(256, 160, 84, 50, "#FFFFFF", p=4))
     body.append(f'<rect x="252" y="196" width="8" height="12" fill="{INK}"/><rect x="256" y="200" width="4" height="4" fill="#FFFFFF"/>')
@@ -303,7 +305,7 @@ def footer():
     body.append(text(600, 74, line, 33, "#FFFFFF", bold=True, anchor="middle", shadow="#000F24"))
     body.append(text(600, 108, sub, 16.5, "#9CCDF4", anchor="middle"))
     parade = (bob(sprite(BIRD, BIRD_C, 4, 0, 170 - 12 * 4), dy=-8, dur="0.4s")
-              + bob(sprite(QUOKKA, QUOKKA_C, 4, 64, 170 - 16 * 4), dy=-4, dur="0.5s")
+              + bob(sprite(QUOKKA, QUOKKA_C, 4, 68, 170 - 17 * 4), dy=-4, dur="0.5s")
               + bob(sprite(LION, LION_C, 4, 148, 170 - 16 * 4), dy=-4, dur="0.6s"))
     body.append(f'<g>{parade}<animateTransform attributeName="transform" type="translate" '
                 f'values="-240 0;1220 0" dur="18s" repeatCount="indefinite"/></g>')
