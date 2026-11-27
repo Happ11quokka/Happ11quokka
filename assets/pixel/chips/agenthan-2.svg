@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 89 34" width="89" height="34">
+<title>Demo</title>
+<style>@font-face{font-family:'GalmuriB';src:url(data:font/woff2;base64,d09GMgABAAAAAANcAAwAAAAAB9QAAAMNAAJm6QAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcIAZgAFQKg0CCdAE2AiQDGAsOAAQgBYcOByAbpwZIrgZsY3LoOAjjVbRppOsOw9l8UZq1j9LFePjc7/PcvHxKslSm8agAyRL6+rIwrDoelaiQwL7Ve7WmG0BZkp2VxRCQxbsHug+QMiVSrlXRJYzdbZV7oBhxIu/7uwYWWCBNNAt7r3yf8HyRn07uHTSi04OWLJ++/Q8QztmS6fTDdlRIxjGUw3iMWWPrtgpFFdOpCsOwoCoUy2EMGD2FJbwTZbyzjchMpu1JLveXJ1Ascsmwa0/rZJdhWkCzv8vPayx0LX0GLozr4y2SL3ZIddglkrMPP+r4bZUQYvvdRBwte0cgoFuWG8AyRiR0mMUkMIvZNqAZSrJlCigVGxEe6/bh0UMG8O190DAHeAa8ASCDCSRJSDm3TEcZ5vG8oJljNHM4KlFF7ZUYV3J1nzMuRXVqNeqqEj10mUMXJVwrUXv6s5zhKjGaUPvFmdNy9GqMqakZMx4Xx6LFoKoB3Fx6RUno06/LRYuzY11ziHR7o++AYbG8iAz0aEWirCnjqBguE43ErL5HWiA41MPX3TZG1Qxg8e7wCVEGgmVvI+KuYbeJxuDb8YCzMcLrthBIV/4+d5Vx2vTfbsrvAD9+/wz47foXgHwoHwIaIPghnhq6tBb8zHC/ceIf3TLO5EPjOAj07SpEmA6a8g9L5BFugRlhEQXJuEforPUwnXXoueeIvkWJYGBfTmFkTd5QrcrfdAOMeZAP4zZWwaST/mCKPX2anr2SzzlPHqM7WBLxBGvoytw15OPhFXXfpPsEoQaKQk0izQrFju5f2BDpFFRG+J9cCGrrWtmUQrWxJPLyQjmMguiheBuKqSUflwAPn7iujoaiuIX6nkb3Lq2IGA0iW8CszZehLZLXwy5gq6ZkVMXnUHvU4DmHuHiggqKRooa2jqailkGcyQSkIdEKmkJrS1MEdQ4tkXAZLtnVXXnbXhOsrcWvxLi5868NCFEiXBK0jqz8y2u7OFPC8hWiOepKJLSZiUSW74gIZVdfVQNq0/V9VGI+2zAJZC4cNsrO/bGE3MW5MEt82v4rY0KOphcBAAA=) format('woff2');}</style>
+<path fill="#028B3E" d="M3,3 H86 V6 H89 V31 H86 V34 H3 V31 H0 V6 H3 Z"/>
+<path fill="#03C75A" d="M3,0 H86 V3 H89 V28 H86 V31 H3 V28 H0 V3 H3 Z"/>
+<g transform="translate(10 7.5) scale(0.6666666666666666)"><path fill="#FFFFFF" d="M16.273 12.845 7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727v12.845Z"/></g>
+<text x="32" y="21" font-family="GalmuriB" font-size="16" fill="#FFFFFF" text-anchor="start">Demo</text>
+</svg>

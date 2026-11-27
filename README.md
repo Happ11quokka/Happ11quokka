@@ -44,10 +44,10 @@
 
 <sub><i>Every gym I've walked into so far, numbered in the order I showed up.</i></sub>
 
-![Badges](https://img.shields.io/badge/Badges-16-002856?style=for-the-badge)
+![Badges](https://img.shields.io/badge/Badges-17-002856?style=for-the-badge)
 ![In Progress](https://img.shields.io/badge/In_Progress-7-2F7BD6?style=for-the-badge)
 ![Cleared](https://img.shields.io/badge/Cleared-7-2DA44E?style=for-the-badge)
-![Trophies](https://img.shields.io/badge/Trophies-2-C9971C?style=for-the-badge)
+![Trophies](https://img.shields.io/badge/Trophies-3-C9971C?style=for-the-badge)
 
 </div>
 
@@ -79,6 +79,10 @@
   <a href="https://www.mois.go.kr"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/cards/16-mois.svg" width="180" alt="No.16 Korea MOIS — Youth Public AX Supporter" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Happ11quokka/AgentHan"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/cards/17-agenthan-ncp.svg" width="180" alt="No.17 AgentHan × NAVER Cloud — AI Phone Order · RAG · NCP" /></a>
+</p>
+
 </details>
 
 <!-- ══════════════════════════════════════════════════════ -->
@@ -89,7 +93,7 @@
 <summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-stack.svg" width="95%" align="absmiddle" alt="🛠️ Tech Stack" /></summary>
 <br/>
 
-<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/stack.svg" width="100%" alt="Tech Stack — Agent Engineering (Advanced): Harness Engineering, Loop Engineering (ReAct · Search-o1), Multi-Agent, Human-in-the-Loop, Approval Gates, Self-Evolving Agent, MCP · Tool Use, LangGraph, LangSmith, Claude Code, Codex, Kiro / LLM · RAG (Advanced): RAG · HyDE, Reranking, Speculative Prefetch, LLM Routing, Structured Output, Quantization (GPTQ · AWQ), OpenAI, Gemini, DeepSeek, Qwen3, EXAONE, HyperCLOVA X, llama.cpp, Ollama, vLLM, BGE-M3, Cohere Rerank / Vector Search (Intermediate): pgvector, Milvus · DiskANN, Qdrant · HNSW, FAISS, ChromaDB, Pinecone / Vision · Multimodal (Intermediate): SAM 3, SAM 2, YOLOv8, GPT-4o Vision, Qwen-VL, PaddleOCR, EasyOCR, Tesseract, OpenCV, Roboflow, Gradio / Generative Media (Intermediate): Gemini Image, Seedance 2.0, Lyria, ElevenLabs, FFmpeg / ML · Data (Intermediate): PyTorch, Transformers, XGBoost, pandas, SciPy, Backtesting / Mobile · App (Advanced): Flutter, Dart, Riverpod (MVVM), Swift, SwiftUI, watchOS, Firebase FCM / Web Frontend (Intermediate): React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, TanStack Query, React Flow, Framer Motion, Three.js, next-intl / Backend · Data (Intermediate): Python, FastAPI, Node.js, SQLAlchemy, Pydantic, Alembic, Zod, PostgreSQL, Supabase, Redis, SQLite, Firebase / Cloud · DevOps (Intermediate): AWS Amplify, Amazon Bedrock, AWS Lambda, API Gateway, DynamoDB, Amazon S3, Cognito, CloudFront, Docker, Railway, Vercel, NGINX, Caddy / Testing · Tooling (Intermediate): pytest, Vitest, Playwright, uv, Git / Hardware · Embedded (Learning): ESP32-C3, ESP-IDF, KiCad, JLCPCB PCBA / Design · Docs (Advanced): Figma, draw.io, Notion" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/stack.svg" width="100%" alt="Tech Stack — Agent Engineering (Advanced): Harness Engineering, Loop Engineering (ReAct · Search-o1), Multi-Agent, Human-in-the-Loop, Approval Gates, Self-Evolving Agent, MCP · Tool Use, LangGraph, LangSmith, Claude Code, Agent Skills, Codex, Kiro / LLM · RAG (Advanced): RAG · HyDE, Hybrid Search (BM25 · RRF), Reranking, Speculative Prefetch, LLM Routing, Structured Output, Quantization (GPTQ · AWQ), OpenAI, Gemini, DeepSeek, Qwen3, Gemma, EXAONE, HyperCLOVA X, CLOVA Studio Tuning, CLOVA Embedding, llama.cpp, Ollama, vLLM, BGE-M3, Cohere Rerank / Vector Search (Intermediate): pgvector, Milvus · DiskANN, Qdrant · HNSW, FAISS, ChromaDB, Pinecone / Vision · Multimodal (Intermediate): SAM 3, SAM 2, YOLOv8, GPT-4o Vision, Qwen-VL, PaddleOCR, EasyOCR, Tesseract, OpenCV, Roboflow, Gradio / Generative Media · Ads (Intermediate): Gemini Image, Seedance 2.0, Lyria, ElevenLabs, FFmpeg, Meta Ads, AppLovin / Speech · Voice AI (Intermediate): CLOVA Speech (STT), CLOVA Voice (TTS), Papago, Smart Turn (ONNX), VAD · Barge-in, WebSocket Streaming / ML · Data (Intermediate): PyTorch, Transformers, XGBoost, pandas, SciPy, Backtesting / Mobile · App (Advanced): Flutter, Dart, Riverpod (MVVM), Swift, SwiftUI, watchOS, Firebase FCM / Web Frontend (Intermediate): React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, TanStack Query, React Flow, Framer Motion, Three.js, next-intl / Backend · Data (Intermediate): Python, FastAPI, Node.js, SQLAlchemy, Pydantic, Alembic, Zod, PostgreSQL, Supabase, Redis, SQLite, Firebase / Cloud · DevOps (Intermediate): NAVER Cloud Platform, NCP Cloud DB, AWS Amplify, Amazon Bedrock, AWS Lambda, API Gateway, DynamoDB, Amazon S3, Cognito, CloudFront, Docker, Railway, Vercel, NGINX, Caddy / Testing · Tooling (Intermediate): pytest, Vitest, Playwright, uv, Git / Hardware · Embedded (Learning): ESP32-C3, ESP-IDF, KiCad, JLCPCB PCBA / Design · Docs (Advanced): Figma, draw.io, Notion, python-pptx" />
 
 </details>
 
@@ -220,8 +224,33 @@
 <!-- ══════════════════════════════════════════════════════ -->
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-work.svg" width="95%" align="absmiddle" alt="🌟 Featured Work — As-Is Process Agent · Capstone · KIROTHON Store · Ulog · dAIso · HARU · more" /></summary>
+<summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-work.svg" width="95%" align="absmiddle" alt="🌟 Featured Work — AgentHan · As-Is Process Agent · Capstone · KIROTHON Store · Ulog · dAIso · HARU · more" /></summary>
 <br/>
+
+### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/agenthan-ncp.png" height="32" align="center" alt="" /> AgentHan — AI assistant for small-business owners on NAVER · 🏆 2nd Prize
+
+<p>
+<a href="https://github.com/Happ11quokka/AgentHan"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-1.svg" height="26" width="65" alt="Repo" /></a>
+<a href="https://211-233-223-99.sslip.io/?naver=0"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-2.svg" height="26" width="68" alt="Demo" /></a>
+<a href="https://www.ncloud.com/product/aiService/clovaSpeech"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-3.svg" height="26" width="128" alt="CLOVA Speech" /></a>
+<a href="https://www.ncloud.com/product/aiService/clovaVoice"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-4.svg" height="26" width="115" alt="CLOVA Voice" /></a>
+<a href="https://www.ncloud.com/product/aiService/clovaStudio"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-5.svg" height="26" width="126" alt="HyperCLOVA X" /></a>
+<a href="https://github.com/pipecat-ai/smart-turn"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-6.svg" height="26" width="128" alt="Smart Turn ONNX" /></a>
+<a href="https://github.com/pgvector/pgvector"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-7.svg" height="26" width="93" alt="pgvector" /></a>
+<a href="https://fastapi.tiangolo.com"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-8.svg" height="26" width="82" alt="FastAPI" /></a>
+<a href="https://www.docker.com"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-9.svg" height="26" width="79" alt="Docker" /></a>
+<a href="https://www.ncloud.com"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/agenthan-10.svg" height="26" width="57" alt="NCP" /></a>
+</p>
+
+`AI Bootcamp Innovation Challenger 2026 · NAVER Cloud track · 2nd Prize (KIAT President's Award)` · `Sep – Nov 2026` · `Four-person Hanyang team · Role: AI phone ordering, store RAG, NCP deployment`
+
+> Owners on NAVER Smart Place skip most of its features, and many can't take phone orders while cooking or in Korean. After interviewing 60 shops, our team built an assistant that runs the store through chat; I built the AI phone line, the store-knowledge RAG and the NCP deployment.
+
+- <img src="https://api.iconify.design/lucide:phone-call.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**AI phone ordering** — browser call over WebSocket → CLOVA Speech streaming STT → a tuned HyperCLOVA X slot parser on an order state machine → CLOVA Voice TTS. Smart Turn v3.2 (ONNX) on the server detects end of turn and barge-in, and the owner gets the order in their own language via Papago. End of speech → first AI audio in **1.6–2.2 s** on the server
+- <img src="https://api.iconify.design/lucide:database.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Store-knowledge RAG** — menus, reviews and store info cleaned into one `StoreKnowledge` search shared by the assistant and the phone: aliases, rules and BM25 fused with CLOVA embedding v2 (bge-m3) vectors by RRF on pgvector, reaching Recall@1 **0.800** on unseen questions
+- <img src="https://api.iconify.design/lucide:server.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**NCP deployment** — one FastAPI app (REST · WebSocket · SSE) for the owner screen, the phone line and the order cards, running on an NCP server with Docker Compose + Caddy HTTPS and NCP Cloud DB for PostgreSQL + pgvector, calling only NAVER Cloud models
+
+---
 
 ### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/ey.png" height="32" align="center" alt="" /> As-Is Process Agent <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/ey-logo-white.svg"><img align="right" height="40" src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/ey-logo.svg" alt="EY" /></picture>
 
@@ -421,9 +450,10 @@
 <!-- ══════════════════════════════════════════════════════ -->
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-awards.svg" width="95%" align="absmiddle" alt="🏆 Awards — Hyundai NGV · AWS KIROTHON · FORIF · HySpark · more" /></summary>
+<summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-awards.svg" width="95%" align="absmiddle" alt="🏆 Awards — NAVER Cloud · Hyundai NGV · AWS KIROTHON · FORIF · HySpark · more" /></summary>
 <br/>
 
+- <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**2nd Prize · KIAT President's Award (한국산업기술진흥원장상)** — AI Bootcamp Innovation Challenger 2026, NAVER Cloud track · [AgentHan](https://github.com/Happ11quokka/AgentHan) · `Nov 2026`
 - <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Excellence Award** — [AWS KIROTHON Hackathon](https://n.news.naver.com/article/025/0003514864?sid=102) · `Mar 2026`
 - <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Grand Prize** — [Hyundai NGV HYPER AI Hackathon](https://www.beyondpost.co.kr/view.php?ud=20260205175252753192e75d13a3_30) · `Jan 2026`
 - <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**1st Place** — [FORIF Programming Club Ideathon](https://forif.org/announcement/34) · `Dec 2025`

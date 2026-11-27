@@ -95,6 +95,12 @@
      "icon_color": "white"
     },
     {
+     "label": "Hybrid Search (BM25 · RRF)",
+     "color": "#1C5FA8",
+     "icon": null,
+     "icon_color": "white"
+    },
+    {
      "label": "Reranking",
      "color": "#1C5FA8",
      "icon": null,
@@ -162,6 +168,18 @@
     },
     {
      "label": "HyperCLOVA X",
+     "color": "#03C75A",
+     "icon": "naver",
+     "icon_color": "white"
+    },
+    {
+     "label": "CLOVA Studio Tuning",
+     "color": "#03C75A",
+     "icon": "naver",
+     "icon_color": "white"
+    },
+    {
+     "label": "CLOVA Embedding",
      "color": "#03C75A",
      "icon": "naver",
      "icon_color": "white"
@@ -355,6 +373,48 @@
     {
      "label": "AppLovin",
      "color": "#000000",
+     "icon": null,
+     "icon_color": "white"
+    }
+   ]
+  },
+  {
+   "domain": "Speech · Voice AI",
+   "level": "Intermediate",
+   "items": [
+    {
+     "label": "CLOVA Speech (STT)",
+     "color": "#03C75A",
+     "icon": "naver",
+     "icon_color": "white"
+    },
+    {
+     "label": "CLOVA Voice (TTS)",
+     "color": "#03C75A",
+     "icon": "naver",
+     "icon_color": "white"
+    },
+    {
+     "label": "Papago",
+     "color": "#03C75A",
+     "icon": "naver",
+     "icon_color": "white"
+    },
+    {
+     "label": "Smart Turn (ONNX)",
+     "color": "#1C5FA8",
+     "icon": null,
+     "icon_color": "white"
+    },
+    {
+     "label": "VAD · Barge-in",
+     "color": "#1C5FA8",
+     "icon": null,
+     "icon_color": "white"
+    },
+    {
+     "label": "WebSocket Streaming",
+     "color": "#1C5FA8",
      "icon": null,
      "icon_color": "white"
     }
@@ -604,6 +664,18 @@
    "domain": "Cloud · DevOps",
    "level": "Intermediate",
    "items": [
+    {
+     "label": "NAVER Cloud Platform",
+     "color": "#03C75A",
+     "icon": "naver",
+     "icon_color": "white"
+    },
+    {
+     "label": "NCP Cloud DB",
+     "color": "#03C75A",
+     "icon": "naver",
+     "icon_color": "white"
+    },
     {
      "label": "AWS Amplify",
      "color": "#FF9900",

@@ -1,5 +1,67 @@
 {
  "entries": {
+  "agenthan": [
+   {
+    "label": "Repo",
+    "color": "#181717",
+    "icon": "github",
+    "url": "https://github.com/Happ11quokka/AgentHan"
+   },
+   {
+    "label": "Demo",
+    "color": "#03C75A",
+    "icon": "naver",
+    "url": "https://211-233-223-99.sslip.io/?naver=0"
+   },
+   {
+    "label": "CLOVA Speech",
+    "color": "#03C75A",
+    "icon": "naver",
+    "url": "https://www.ncloud.com/product/aiService/clovaSpeech"
+   },
+   {
+    "label": "CLOVA Voice",
+    "color": "#03C75A",
+    "icon": "naver",
+    "url": "https://www.ncloud.com/product/aiService/clovaVoice"
+   },
+   {
+    "label": "HyperCLOVA X",
+    "color": "#03C75A",
+    "icon": "naver",
+    "url": "https://www.ncloud.com/product/aiService/clovaStudio"
+   },
+   {
+    "label": "Smart Turn ONNX",
+    "color": "#1C5FA8",
+    "icon": null,
+    "url": "https://github.com/pipecat-ai/smart-turn"
+   },
+   {
+    "label": "pgvector",
+    "color": "#4169E1",
+    "icon": "postgresql",
+    "url": "https://github.com/pgvector/pgvector"
+   },
+   {
+    "label": "FastAPI",
+    "color": "#009688",
+    "icon": "fastapi",
+    "url": "https://fastapi.tiangolo.com"
+   },
+   {
+    "label": "Docker",
+    "color": "#2496ED",
+    "icon": "docker",
+    "url": "https://www.docker.com"
+   },
+   {
+    "label": "NCP",
+    "color": "#03C75A",
+    "icon": "naver",
+    "url": "https://www.ncloud.com"
+   }
+  ],
   "sgr": [
    {
     "label": "Claude Code",

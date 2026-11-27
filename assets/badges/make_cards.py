@@ -38,6 +38,7 @@ BADGES = [
     ("sgr", "https://www.samsungsgr.com", "Samsung Global Research", "FDE & AX Advisor", "2026", A, None),
     ("ey", "https://www.ey.com/ko_kr", "Hanyang × EY Han Young", "Undergraduate Researcher", "2026", A, None),
     ("mois", "https://www.mois.go.kr", "Korea MOIS", "Youth Public AX Supporter", "2026", A, None),
+    ("agenthan-ncp", "https://github.com/Happ11quokka/AgentHan", "AgentHan × NAVER Cloud", "AI Phone Order · RAG · NCP", "2026", G, "2ND PRIZE"),
 ]
 
 STATUS = {  # chip colour, chip text
