@@ -120,9 +120,9 @@
 
 > Researchers at a corporate think tank want AI in the work they already do. I work on-site as a forward-deployed engineer: I find the problem with them, check what the tech can actually handle, and build the tool.
 
-- <img src="https://api.iconify.design/lucide:presentation.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Deck Agent: build & verification** — the LLM decides the slide structure and wording, and a Python CLI handles checks and rendering. One **JSON slot schema** both feeds the model and validates its output, and the template-built HTML is checked for overflow and clipping with Playwright
-- <img src="https://api.iconify.design/lucide:languages.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Translation Skill: design & evaluation** — analysed four existing Skills and turned the house style into rules, a glossary and examples, then rebuilt the flow as faithful translation → rewrite → review by a subagent with its own context. Measured how often the glossary was re-read and proposed a fix that cuts glossary input tokens by **~80%**
-- <img src="https://api.iconify.design/lucide:message-square-text.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**AI & AX consulting by research group** — technical support built on each group's work and requirements: a receipt-processing program for the Japan subsidiary, R&D on hospital logistics robots, and a review of the financial-markets mailing service
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/presentation.svg" height="14" align="top" alt=""> &nbsp;**Deck Agent: build & verification** — the LLM decides the slide structure and wording, and a Python CLI handles checks and rendering. One **JSON slot schema** both feeds the model and validates its output, and the template-built HTML is checked for overflow and clipping with Playwright
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/languages.svg" height="14" align="top" alt=""> &nbsp;**Translation Skill: design & evaluation** — analysed four existing Skills and turned the house style into rules, a glossary and examples, then rebuilt the flow as faithful translation → rewrite → review by a subagent with its own context. Measured how often the glossary was re-read and proposed a fix that cuts glossary input tokens by **~80%**
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/message-square-text.svg" height="14" align="top" alt=""> &nbsp;**AI & AX consulting by research group** — technical support built on each group's work and requirements: a receipt-processing program for the Japan subsidiary, R&D on hospital logistics robots, and a review of the financial-markets mailing service
 
 ---
 
@@ -146,10 +146,10 @@
 
 > Profita is GROVA's AI ad-ops platform: paste one App Store link and it analyses the app and its competitors, plans the ads, produces and checks the creatives, and uploads them to ad platforms. I built the multi-agent system behind it, the chat Studio clients work in, and the operator Console.
 
-- <img src="https://api.iconify.design/lucide:puzzle.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Agent harness** — a hand-written TypeScript harness keeps the LLM apart from execution: code fixes the node order, every model turn passes budget and tool checks, and untrusted competitor ads are read only by isolated model calls
-- <img src="https://api.iconify.design/lucide:clapperboard.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Profita Creative Engine** — intelligence → strategy → production → QC → export. Production agents generate Gemini images, Gemini keyframes animated by **Seedance 2.0** and cut in FFmpeg, Codex-built HTML **playables**, and ElevenLabs voice over Lyria music. QC failures are re-rendered or regenerated before a human steps in, and runs ship as AppLovin / Meta packages
-- <img src="https://api.iconify.design/lucide:layout-panel-left.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Studio & Console** — a React chat Studio with confirmation cards, Human-in-the-Loop approval gates and a React Flow **Agent Map**, plus an operator Console and queue worker. A per-request read cache with parallel prefetch cut the gallery from 86 SQL queries to 11, and replies stream over SSE
-- <img src="https://api.iconify.design/lucide:presentation.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Shanghai investor demo** — ran the live demo and Q&A for VCs and investors in Shanghai: the architecture, ad-platform integration (MCP, later in-process tools) and multi-agent runs traced through their logs
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/puzzle.svg" height="14" align="top" alt=""> &nbsp;**Agent harness** — a hand-written TypeScript harness keeps the LLM apart from execution: code fixes the node order, every model turn passes budget and tool checks, and untrusted competitor ads are read only by isolated model calls
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/clapperboard.svg" height="14" align="top" alt=""> &nbsp;**Profita Creative Engine** — intelligence → strategy → production → QC → export. Production agents generate Gemini images, Gemini keyframes animated by **Seedance 2.0** and cut in FFmpeg, Codex-built HTML **playables**, and ElevenLabs voice over Lyria music. QC failures are re-rendered or regenerated before a human steps in, and runs ship as AppLovin / Meta packages
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/layout-panel-left.svg" height="14" align="top" alt=""> &nbsp;**Studio & Console** — a React chat Studio with confirmation cards, Human-in-the-Loop approval gates and a React Flow **Agent Map**, plus an operator Console and queue worker. A per-request read cache with parallel prefetch cut the gallery from 86 SQL queries to 11, and replies stream over SSE
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/presentation.svg" height="14" align="top" alt=""> &nbsp;**Shanghai investor demo** — ran the live demo and Q&A for VCs and investors in Shanghai: the architecture, ad-platform integration (MCP, later in-process tools) and multi-agent runs traced through their logs
 
 ---
 
@@ -170,9 +170,9 @@
 
 > Industrial images are full of objects that look identical but **mean** different things. I automate meaning-based labeling for these images and turn natural-language instructions into CNC panel operations for a robot arm, using multimodal AI and Human-in-the-Loop agent pipelines.
 
-- <img src="https://api.iconify.design/lucide:tag.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Semantic labeling by multimodal context mining** — OCR + an MLLM turn panel text into meaning-based concept prompts for **SAM 3**. One SAM 2 click becomes an image exemplar that finds every look-alike, attribute prompting reads LED state, and labels propagate to the batch for Human-in-the-Loop review (LangGraph)
-- <img src="https://api.iconify.design/lucide:workflow.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Natural-language CNC robot control** — YOLOv8 reads the panel's keys and lamps, the instruction becomes a goal state, and ApBot's **goal-conditioned A\*** over a manual-grounded state machine returns the press order with 2D coordinates for the arm. Built for two real panels; rule vs. cloud vs. local LLM goal extraction compared for offline use
-- <img src="https://api.iconify.design/lucide:circle-check.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**KDMS 2026 poster, first author** — *Multimodal Context Mining for Semantic Labeling of Industrial Images*
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/tag.svg" height="14" align="top" alt=""> &nbsp;**Semantic labeling by multimodal context mining** — OCR + an MLLM turn panel text into meaning-based concept prompts for **SAM 3**. One SAM 2 click becomes an image exemplar that finds every look-alike, attribute prompting reads LED state, and labels propagate to the batch for Human-in-the-Loop review (LangGraph)
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/workflow.svg" height="14" align="top" alt=""> &nbsp;**Natural-language CNC robot control** — YOLOv8 reads the panel's keys and lamps, the instruction becomes a goal state, and ApBot's **goal-conditioned A\*** over a manual-grounded state machine returns the press order with 2D coordinates for the arm. Built for two real panels; rule vs. cloud vs. local LLM goal extraction compared for offline use
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/circle-check.svg" height="14" align="top" alt=""> &nbsp;**KDMS 2026 poster, first author** — *Multimodal Context Mining for Semantic Labeling of Industrial Images*
 
 ---
 
@@ -193,8 +193,8 @@
 > Bird owners struggle to catch health problems early, and avian vets are hard to reach. I founded and run PerchCare, an AI health-management platform for pet birds.
 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apple/white"><img alt="Apple" src="https://cdn.simpleicons.org/apple/black" height="13"></picture> &nbsp;**Launch & growth** — live on the iOS App Store with **680+ sign-ups** in KR · EN · 中文; backed by Hanyang University's Startup Support Center and selected as a Saehaeam Foundation startup scholar
-- <img src="https://api.iconify.design/lucide:book-open.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**RAG & hybrid AI agent** — a knowledge base of 30+ species and 50+ diseases from a Shanghai exotic-animal hospital's clinical material, searched with **HyDE** + pgvector HNSW + re-ranking. Questions are routed by type and language (DeepSeek adds context for 中文), and GPT-4o Vision photo check-ups and the Dr. Aeng (앵박사) chatbot answer against the bird's own records
-- <img src="https://api.iconify.design/lucide:scale.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**IoT smart perch scale** — weighs the bird when it lands, so there's no handling stress: ESP32-C3 on a 44 × 44 mm KiCad board with Li-Po power and an I²C load cell
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/book-open.svg" height="14" align="top" alt=""> &nbsp;**RAG & hybrid AI agent** — a knowledge base of 30+ species and 50+ diseases from a Shanghai exotic-animal hospital's clinical material, searched with **HyDE** + pgvector HNSW + re-ranking. Questions are routed by type and language (DeepSeek adds context for 中文), and GPT-4o Vision photo check-ups and the Dr. Aeng (앵박사) chatbot answer against the bird's own records
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/scale.svg" height="14" align="top" alt=""> &nbsp;**IoT smart perch scale** — weighs the bird when it lands, so there's no handling stress: ESP32-C3 on a 44 × 44 mm KiCad board with Li-Po power and an I²C load cell
 
 ---
 
@@ -213,9 +213,9 @@
 
 > Can an LLM's read of the news be used as a trading signal in Korean equities? I was second author on the paper that tested it.
 
-- <img src="https://api.iconify.design/lucide:newspaper.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**GPT news-sentiment strategy** — scored **~500K Maeil Business articles** (2022.01–2025.03) with GPT-4.1 Nano, mapped each article to its listed stock, and joined the result to FnGuide daily prices
-- <img src="https://api.iconify.design/lucide:chart-no-axes-combined.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Market-neutral long-short backtest** — daily-rebalanced portfolio, long on positive-sentiment stocks and short on negative, with entry and exit set by publication window (PRE / IN / AFTER / DAY-OFF)
-- <img src="https://api.iconify.design/lucide:file-text.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**APAF 2025 paper, 2nd author** — **+11.91%** cumulative return, Sharpe 0.38, against **KOSPI −14.43%** over the same period
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/newspaper.svg" height="14" align="top" alt=""> &nbsp;**GPT news-sentiment strategy** — scored **~500K Maeil Business articles** (2022.01–2025.03) with GPT-4.1 Nano, mapped each article to its listed stock, and joined the result to FnGuide daily prices
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/chart-no-axes-combined.svg" height="14" align="top" alt=""> &nbsp;**Market-neutral long-short backtest** — daily-rebalanced portfolio, long on positive-sentiment stocks and short on negative, with entry and exit set by publication window (PRE / IN / AFTER / DAY-OFF)
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/file-text.svg" height="14" align="top" alt=""> &nbsp;**APAF 2025 paper, 2nd author** — **+11.91%** cumulative return, Sharpe 0.38, against **KOSPI −14.43%** over the same period
 
 </details>
 
@@ -246,9 +246,9 @@
 
 > Owners on NAVER Smart Place skip most of its features, and many can't take phone orders while cooking or in Korean. After interviewing 60 shops, our team built an assistant that runs the store through chat; I built the AI phone line, the store-knowledge RAG and the NCP deployment.
 
-- <img src="https://api.iconify.design/lucide:phone-call.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**AI phone ordering** — browser call over WebSocket → CLOVA Speech streaming STT → a tuned HyperCLOVA X slot parser on an order state machine → CLOVA Voice TTS. Smart Turn v3.2 (ONNX) on the server detects end of turn and barge-in, and the owner gets the order in their own language via Papago. End of speech → first AI audio in **1.6–2.2 s** on the server
-- <img src="https://api.iconify.design/lucide:database.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Store-knowledge RAG** — menus, reviews and store info cleaned into one `StoreKnowledge` search shared by the assistant and the phone: aliases, rules and BM25 fused with CLOVA embedding v2 (bge-m3) vectors by RRF on pgvector, reaching Recall@1 **0.800** on unseen questions
-- <img src="https://api.iconify.design/lucide:server.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**NCP deployment** — one FastAPI app (REST · WebSocket · SSE) for the owner screen, the phone line and the order cards, running on an NCP server with Docker Compose + Caddy HTTPS and NCP Cloud DB for PostgreSQL + pgvector, calling only NAVER Cloud models
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/phone-call.svg" height="14" align="top" alt=""> &nbsp;**AI phone ordering** — browser call over WebSocket → CLOVA Speech streaming STT → a tuned HyperCLOVA X slot parser on an order state machine → CLOVA Voice TTS. Smart Turn v3.2 (ONNX) on the server detects end of turn and barge-in, and the owner gets the order in their own language via Papago. End of speech → first AI audio in **1.6–2.2 s** on the server
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/database.svg" height="14" align="top" alt=""> &nbsp;**Store-knowledge RAG** — menus, reviews and store info cleaned into one `StoreKnowledge` search shared by the assistant and the phone: aliases, rules and BM25 fused with CLOVA embedding v2 (bge-m3) vectors by RRF on pgvector, reaching Recall@1 **0.800** on unseen questions
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/server.svg" height="14" align="top" alt=""> &nbsp;**NCP deployment** — one FastAPI app (REST · WebSocket · SSE) for the owner screen, the phone line and the order cards, running on an NCP server with Docker Compose + Caddy HTTPS and NCP Cloud DB for PostgreSQL + pgvector, calling only NAVER Cloud models
 
 ---
 
@@ -269,9 +269,9 @@
 
 > Consultants rebuild a bank's **as-is** process by hand from its manuals. On a four-person Hanyang × EY team, I build the agent that drafts it on local models.
 
-- <img src="https://api.iconify.design/lucide:file-search.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Manual → clauses** — local VLMs (Qwen3.5, Gemma 4, PaddleOCR-VL) read scanned manuals, which are split into clause chunks with stable IDs and cross-references linked across pages
-- <img src="https://api.iconify.design/lucide:git-fork.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**As-is process graph** — schema-constrained extraction of activities, roles, documents and branches, each cited to its clause, with HITL, pain-point and to-be candidates for consultants
-- <img src="https://api.iconify.design/lucide:lock.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Closed-network ready** — a fixed-stage pipeline with constrained decoding through one OpenAI-compatible client: Ollama in development, vLLM inside the bank
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/file-search.svg" height="14" align="top" alt=""> &nbsp;**Manual → clauses** — local VLMs (Qwen3.5, Gemma 4, PaddleOCR-VL) read scanned manuals, which are split into clause chunks with stable IDs and cross-references linked across pages
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/git-fork.svg" height="14" align="top" alt=""> &nbsp;**As-is process graph** — schema-constrained extraction of activities, roles, documents and branches, each cited to its clause, with HITL, pain-point and to-be candidates for consultants
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/lock.svg" height="14" align="top" alt=""> &nbsp;**Closed-network ready** — a fixed-stage pipeline with constrained decoding through one OpenAI-compatible client: Ollama in development, vLLM inside the bank
 
 ---
 
@@ -291,9 +291,9 @@
 
 > *소형 LLM을 이용한 Agentic RAG 검색 Latency Hiding 가능성 탐구* — can a small draft LLM run the target's next search early and hide retrieval latency?
 
-- <img src="https://api.iconify.design/lucide:database.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Disk-scale retrieval** — ~29.5M Wikipedia BGE-M3 vectors in Qdrant (SSD) plus Milvus DiskANN (HDD); moving to Search-o1 raised HotpotQA EM **0.0% → 46.7%**
-- <img src="https://api.iconify.design/lucide:target.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Speculative prefetch** — a Qwen3-1.7B draft predicted the Qwen3-14B target's next search **16.3%** (FanOutQA) / **13.6%** (Search-o1) of the time, hiding ~350 s of search with identical results
-- <img src="https://api.iconify.design/lucide:scale.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Finding** — on one machine E2E got **6–18% slower**: GPU bandwidth contention and HDD I/O from missed prefetches cancelled the gain
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/database.svg" height="14" align="top" alt=""> &nbsp;**Disk-scale retrieval** — ~29.5M Wikipedia BGE-M3 vectors in Qdrant (SSD) plus Milvus DiskANN (HDD); moving to Search-o1 raised HotpotQA EM **0.0% → 46.7%**
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/target.svg" height="14" align="top" alt=""> &nbsp;**Speculative prefetch** — a Qwen3-1.7B draft predicted the Qwen3-14B target's next search **16.3%** (FanOutQA) / **13.6%** (Search-o1) of the time, hiding ~350 s of search with identical results
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/scale.svg" height="14" align="top" alt=""> &nbsp;**Finding** — on one machine E2E got **6–18% slower**: GPU bandwidth contention and HDD I/O from missed prefetches cancelled the gain
 
 ---
 
@@ -314,9 +314,9 @@
 
 > One place for students to archive projects, find competitions and match teammates, built by a two-person team in a one-day AWS hackathon with **[Kiro](https://kiro.dev)**.
 
-- <img src="https://api.iconify.design/lucide:file-check.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Spec-driven build in Kiro** — requirements → design → tasks: 8 user stories, a typed domain model and ~50 traced tasks, guided by steering docs and agent hooks
-- <img src="https://api.iconify.design/lucide:bot.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**AI concierge & frontend** — a Next.js 16 + React 19 prototype with a chat concierge and Vibe Coding guide, project archive, event board and team recruiting
-- <img src="https://api.iconify.design/lucide:cloud.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Planned AWS serverless backend** — CloudFront → Amplify → API Gateway → Lambda, with Bedrock for the concierge, DynamoDB for data, Cognito and S3
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/file-check.svg" height="14" align="top" alt=""> &nbsp;**Spec-driven build in Kiro** — requirements → design → tasks: 8 user stories, a typed domain model and ~50 traced tasks, guided by steering docs and agent hooks
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/bot.svg" height="14" align="top" alt=""> &nbsp;**AI concierge & frontend** — a Next.js 16 + React 19 prototype with a chat concierge and Vibe Coding guide, project archive, event board and team recruiting
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/cloud.svg" height="14" align="top" alt=""> &nbsp;**Planned AWS serverless backend** — CloudFront → Amplify → API Gateway → Lambda, with Bedrock for the concierge, DynamoDB for data, Cognito and S3
 
 ---
 
@@ -336,9 +336,9 @@
 
 > A KakaoTalk chatbot that turns a feeling into an **Emotion Gem** and shows it back in a PWA. I owned the backend on a four-person team.
 
-- <img src="https://api.iconify.design/lucide:brain.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Two-stage emotion classification** — a classifier LLM maps 25 expressions onto 10 emotion codes and a supervisor LLM corrects it: **41.7% → 97.3%**
-- <img src="https://api.iconify.design/lucide:timer.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Async FastAPI backend** — answers within Kakao's 5-second webhook limit and sends the LLM result on the callback; PostgreSQL + async SQLAlchemy, per-user SSE gem updates
-- <img src="https://api.iconify.design/lucide:activity.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Redis live analytics** — pipelined counters, HyperLogLog DAU / WAU / MAU, a 300 events/min rate limit and Pub/Sub fan-out to the dashboard's SSE
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/brain.svg" height="14" align="top" alt=""> &nbsp;**Two-stage emotion classification** — a classifier LLM maps 25 expressions onto 10 emotion codes and a supervisor LLM corrects it: **41.7% → 97.3%**
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/timer.svg" height="14" align="top" alt=""> &nbsp;**Async FastAPI backend** — answers within Kakao's 5-second webhook limit and sends the LLM result on the callback; PostgreSQL + async SQLAlchemy, per-user SSE gem updates
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/activity.svg" height="14" align="top" alt=""> &nbsp;**Redis live analytics** — pipelined counters, HyperLogLog DAU / WAU / MAU, a 300 events/min rate limit and Pub/Sub fan-out to the dashboard's SSE
 
 ---
 
@@ -360,9 +360,9 @@
 
 > An AI inspection agent that finds defects in semiconductor material images and analyzes each one with a multimodal LLM, built by a two-person team.
 
-- <img src="https://api.iconify.design/lucide:repeat.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Two-stage prompting** — YOLO detects defects, then GPT-4o analyzes each one
-- <img src="https://api.iconify.design/lucide:search.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Confidence-based recheck** — low-confidence calls rerun through one of four image-preprocessing tools
-- <img src="https://api.iconify.design/lucide:vote.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Weighted voting** — results from each stage combine into the final defect verdict
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/repeat.svg" height="14" align="top" alt=""> &nbsp;**Two-stage prompting** — YOLO detects defects, then GPT-4o analyzes each one
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/search.svg" height="14" align="top" alt=""> &nbsp;**Confidence-based recheck** — low-confidence calls rerun through one of four image-preprocessing tools
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/vote.svg" height="14" align="top" alt=""> &nbsp;**Weighted voting** — results from each stage combine into the final defect verdict
 
 ---
 
@@ -383,9 +383,9 @@
 
 > An iPhone + Apple Watch smart-home app that adjusts appliances to the user's fatigue. I built the iOS / watchOS app and its UI/UX on a four-person team.
 
-- <img src="https://api.iconify.design/lucide:smartphone.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**SwiftUI + HealthKit** — background HealthKit queries for heart rate, steps and HRV; HRV goes to FastAPI every 30 min and comes back as a 1–4 fatigue level
-- <img src="https://api.iconify.design/lucide:watch.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Apple Watch & location** — a workout session streams data to the phone over WatchConnectivity every 30 s, and a GPS timeline adds checkpoints on HRV jumps and stays
-- <img src="https://api.iconify.design/lucide:message-circle.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**AI control & demo** — GPT-4o appliance suggestions in a Sendbird chat, approved from a summary card; final demo to **LG Electronics**
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/smartphone.svg" height="14" align="top" alt=""> &nbsp;**SwiftUI + HealthKit** — background HealthKit queries for heart rate, steps and HRV; HRV goes to FastAPI every 30 min and comes back as a 1–4 fatigue level
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/watch.svg" height="14" align="top" alt=""> &nbsp;**Apple Watch & location** — a workout session streams data to the phone over WatchConnectivity every 30 s, and a GPS timeline adds checkpoints on HRV jumps and stays
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/message-circle.svg" height="14" align="top" alt=""> &nbsp;**AI control & demo** — GPT-4o appliance suggestions in a Sendbird chat, approved from a summary card; final demo to **LG Electronics**
 
 <details>
 <summary><b>📦 More projects</b></summary>
@@ -453,14 +453,14 @@
 <summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-awards.svg" width="95%" align="absmiddle" alt="🏆 Awards — NAVER Cloud · Hyundai NGV · AWS KIROTHON · FORIF · HySpark · more" /></summary>
 <br/>
 
-- <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**2nd Prize · KIAT President's Award (한국산업기술진흥원장상)** — AI Bootcamp Innovation Challenger 2026, NAVER Cloud track · [AgentHan](https://github.com/Happ11quokka/AgentHan) · `Nov 2026`
-- <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Excellence Award** — [AWS KIROTHON Hackathon](https://n.news.naver.com/article/025/0003514864?sid=102) · `Mar 2026`
-- <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Grand Prize** — [Hyundai NGV HYPER AI Hackathon](https://www.beyondpost.co.kr/view.php?ud=20260205175252753192e75d13a3_30) · `Jan 2026`
-- <img src="https://api.iconify.design/lucide:trophy.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**1st Place** — [FORIF Programming Club Ideathon](https://forif.org/announcement/34) · `Dec 2025`
-- <img src="https://api.iconify.design/lucide:medal.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**3rd Place** — [HySpark Startup Club Demo Day](https://hyspark.career.greetinghr.com/ko/main) · `Jul 2025`
-- <img src="https://api.iconify.design/lucide:medal.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Excellence Award** — [Hanyang University Startup Academy](https://startup.hanyang.ac.kr/) · `Dec 2024`
-- <img src="https://api.iconify.design/lucide:medal.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**2nd Place** — [HUCC Cryptography Competition](https://sites.google.com/view/hucc/%ED%95%9C%EC%96%91%EC%95%94%ED%98%B8%EA%B3%B5%EB%AA%A8%EC%A0%84) (Hanyang University Cryptography Club) · `Oct 2024`
-- <img src="https://api.iconify.design/lucide:medal.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Gold Medal** — WorldQuant BRAIN Consultant
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/trophy.svg" height="14" align="top" alt=""> &nbsp;**2nd Prize · KIAT President's Award (한국산업기술진흥원장상)** — AI Bootcamp Innovation Challenger 2026, NAVER Cloud track · [AgentHan](https://github.com/Happ11quokka/AgentHan) · `Nov 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/trophy.svg" height="14" align="top" alt=""> &nbsp;**Excellence Award** — [AWS KIROTHON Hackathon](https://n.news.naver.com/article/025/0003514864?sid=102) · `Mar 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/trophy.svg" height="14" align="top" alt=""> &nbsp;**Grand Prize** — [Hyundai NGV HYPER AI Hackathon](https://www.beyondpost.co.kr/view.php?ud=20260205175252753192e75d13a3_30) · `Jan 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/trophy.svg" height="14" align="top" alt=""> &nbsp;**1st Place** — [FORIF Programming Club Ideathon](https://forif.org/announcement/34) · `Dec 2025`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/medal.svg" height="14" align="top" alt=""> &nbsp;**3rd Place** — [HySpark Startup Club Demo Day](https://hyspark.career.greetinghr.com/ko/main) · `Jul 2025`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/medal.svg" height="14" align="top" alt=""> &nbsp;**Excellence Award** — [Hanyang University Startup Academy](https://startup.hanyang.ac.kr/) · `Dec 2024`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/medal.svg" height="14" align="top" alt=""> &nbsp;**2nd Place** — [HUCC Cryptography Competition](https://sites.google.com/view/hucc/%ED%95%9C%EC%96%91%EC%95%94%ED%98%B8%EA%B3%B5%EB%AA%A8%EC%A0%84) (Hanyang University Cryptography Club) · `Oct 2024`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/medal.svg" height="14" align="top" alt=""> &nbsp;**Gold Medal** — WorldQuant BRAIN Consultant
 
 </details>
 
@@ -468,15 +468,15 @@
 <summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-activities.svg" width="95%" align="absmiddle" alt="🚀 Activities & Leadership — ASBG at HYU · Public AX Supporters · LG Aimers · Nexon HelloMate" /></summary>
 <br/>
 
-- <img src="https://api.iconify.design/lucide:cloud.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Core Team** — [ASBG at HYU](https://asbg-hyu.vercel.app/#recruiting) (AWS Student Builders Group), founding cohort · `Aug 2026 – Present`
-- <img src="https://api.iconify.design/lucide:landmark.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Youth Public AX Supporter** — [Ministry of the Interior and Safety](https://www.mois.go.kr) × NIA, building *Youth Money Map (청년머니맵)* · `Sep 2026 – Jan 2027`
-- <img src="https://api.iconify.design/lucide:trending-up.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Consultant** — WorldQuant BRAIN · IQC Stage 1 top 20%
-- <img src="https://api.iconify.design/lucide:cpu.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Participant** — [LG Aimers 8th cohort](https://www.lgaimers.ai/) · LG AI Research · `Jan – Feb 2026`
-- <img src="https://api.iconify.design/lucide:heart-handshake.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Coding Mentor** — [Nexon Foundation HelloMate](https://kr-newsroom.nexon.com/press-center/3399289) · `Sep 2025 – Jan 2026`
-- <img src="https://api.iconify.design/lucide:rocket.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Member** — [HySpark Startup Club](https://hyspark.career.greetinghr.com/ko/main) (3rd cohort) · `2024 – 2025`
-- <img src="https://api.iconify.design/lucide:rocket.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Member** — [Hanyang Startup Academy](https://startup.hanyang.ac.kr/) (21st cohort) · `Sep – Dec 2024`
-- <img src="https://api.iconify.design/lucide:shield.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Member** — [ICEWALL Security Club](https://github.com/hyu-icewall) · `Mar – Sep 2022`
-- <img src="https://api.iconify.design/lucide:house.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;**Activity Director** — [Habitat for Humanity](https://www.habitat.or.kr/business/education) · `Sep 2021 – Dec 2022`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/cloud.svg" height="14" align="top" alt=""> &nbsp;**Core Team** — [ASBG at HYU](https://asbg-hyu.vercel.app/#recruiting) (AWS Student Builders Group), founding cohort · `Aug 2026 – Present`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/landmark.svg" height="14" align="top" alt=""> &nbsp;**Youth Public AX Supporter** — [Ministry of the Interior and Safety](https://www.mois.go.kr) × NIA, building *Youth Money Map (청년머니맵)* · `Sep 2026 – Jan 2027`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/trending-up.svg" height="14" align="top" alt=""> &nbsp;**Consultant** — WorldQuant BRAIN · IQC Stage 1 top 20%
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/cpu.svg" height="14" align="top" alt=""> &nbsp;**Participant** — [LG Aimers 8th cohort](https://www.lgaimers.ai/) · LG AI Research · `Jan – Feb 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/heart-handshake.svg" height="14" align="top" alt=""> &nbsp;**Coding Mentor** — [Nexon Foundation HelloMate](https://kr-newsroom.nexon.com/press-center/3399289) · `Sep 2025 – Jan 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/rocket.svg" height="14" align="top" alt=""> &nbsp;**Member** — [HySpark Startup Club](https://hyspark.career.greetinghr.com/ko/main) (3rd cohort) · `2024 – 2025`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/rocket.svg" height="14" align="top" alt=""> &nbsp;**Member** — [Hanyang Startup Academy](https://startup.hanyang.ac.kr/) (21st cohort) · `Sep – Dec 2024`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/shield.svg" height="14" align="top" alt=""> &nbsp;**Member** — [ICEWALL Security Club](https://github.com/hyu-icewall) · `Mar – Sep 2022`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/house.svg" height="14" align="top" alt=""> &nbsp;**Activity Director** — [Habitat for Humanity](https://www.habitat.or.kr/business/education) · `Sep 2021 – Dec 2022`
 
 </details>
 
@@ -489,13 +489,13 @@
 <br/>
 
 <!-- BLOG-POST-LIST:START -->
-- <img src="https://api.iconify.design/lucide:pen-line.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;[**[청년 공공AX 서포터즈] 1차 활동 후기: OT부터 공공 GitLab**](https://hpyquokka.tistory.com/entry/%EC%B2%AD%EB%85%84-%EA%B3%B5%EA%B3%B5AX-%EC%84%9C%ED%8F%AC%ED%84%B0%EC%A6%88-1%EC%B0%A8-%ED%99%9C%EB%8F%99-%ED%9B%84%EA%B8%B0-OT%EB%B6%80%ED%84%B0-%EA%B3%B5%EA%B3%B5-GitLab) · `대외활동` · `Sep 2026`
-- <img src="https://api.iconify.design/lucide:pen-line.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;[**Perch 4편. 운영·관측 — "장애가 나도 답변은 나가야 한다"**](https://hpyquokka.tistory.com/entry/Perch-4%ED%8E%B8-%EC%9A%B4%EC%98%81%C2%B7%EA%B4%80%EC%B8%A1-%E2%80%94-%EC%9E%A5%EC%95%A0%EA%B0%80-%EB%82%98%EB%8F%84-%EB%8B%B5%EB%B3%80%EC%9D%80-%EB%82%98%EA%B0%80%EC%95%BC-%ED%95%9C%EB%8B%A4) · `창업` · `May 2026`
-- <img src="https://api.iconify.design/lucide:pen-line.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;[**Perch 3편. Vision 헬스체크 — "사진 한 장이 진단을 자처하지 않게 하는 법"**](https://hpyquokka.tistory.com/entry/Perch-3%ED%8E%B8-Vision-%ED%97%AC%EC%8A%A4%EC%B2%B4%ED%81%AC-%E2%80%94-%EC%82%AC%EC%A7%84-%ED%95%9C-%EC%9E%A5%EC%9D%B4-%EC%A7%84%EB%8B%A8%EC%9D%84-%EC%9E%90%EC%B2%98%ED%95%98%EC%A7%80-%EC%95%8A%EA%B2%8C-%ED%95%98%EB%8A%94-%EB%B2%95) · `창업` · `May 2026`
-- <img src="https://api.iconify.design/lucide:pen-line.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;[**초거대 언어 모델(LLM) 압축 — Compressing Large Language Models**](https://hpyquokka.tistory.com/entry/CLLM) · `LG Aimers` · `Jan 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/pen-line.svg" height="14" align="top" alt=""> &nbsp;[**[청년 공공AX 서포터즈] 1차 활동 후기: OT부터 공공 GitLab**](https://hpyquokka.tistory.com/entry/%EC%B2%AD%EB%85%84-%EA%B3%B5%EA%B3%B5AX-%EC%84%9C%ED%8F%AC%ED%84%B0%EC%A6%88-1%EC%B0%A8-%ED%99%9C%EB%8F%99-%ED%9B%84%EA%B8%B0-OT%EB%B6%80%ED%84%B0-%EA%B3%B5%EA%B3%B5-GitLab) · `대외활동` · `Sep 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/pen-line.svg" height="14" align="top" alt=""> &nbsp;[**Perch 4편. 운영·관측 — "장애가 나도 답변은 나가야 한다"**](https://hpyquokka.tistory.com/entry/Perch-4%ED%8E%B8-%EC%9A%B4%EC%98%81%C2%B7%EA%B4%80%EC%B8%A1-%E2%80%94-%EC%9E%A5%EC%95%A0%EA%B0%80-%EB%82%98%EB%8F%84-%EB%8B%B5%EB%B3%80%EC%9D%80-%EB%82%98%EA%B0%80%EC%95%BC-%ED%95%9C%EB%8B%A4) · `창업` · `May 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/pen-line.svg" height="14" align="top" alt=""> &nbsp;[**Perch 3편. Vision 헬스체크 — "사진 한 장이 진단을 자처하지 않게 하는 법"**](https://hpyquokka.tistory.com/entry/Perch-3%ED%8E%B8-Vision-%ED%97%AC%EC%8A%A4%EC%B2%B4%ED%81%AC-%E2%80%94-%EC%82%AC%EC%A7%84-%ED%95%9C-%EC%9E%A5%EC%9D%B4-%EC%A7%84%EB%8B%A8%EC%9D%84-%EC%9E%90%EC%B2%98%ED%95%98%EC%A7%80-%EC%95%8A%EA%B2%8C-%ED%95%98%EB%8A%94-%EB%B2%95) · `창업` · `May 2026`
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/pen-line.svg" height="14" align="top" alt=""> &nbsp;[**초거대 언어 모델(LLM) 압축 — Compressing Large Language Models**](https://hpyquokka.tistory.com/entry/CLLM) · `LG Aimers` · `Jan 2026`
 <!-- BLOG-POST-LIST:END -->
 
-<a href="https://hpyquokka.tistory.com/"><img src="https://api.iconify.design/lucide:arrow-right.svg?color=%231C5FA8" height="14" align="top" alt=""> &nbsp;More on hpyquokka.tistory.com</a>
+<a href="https://hpyquokka.tistory.com/"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/arrow-right.svg" height="14" align="top" alt=""> &nbsp;More on hpyquokka.tistory.com</a>
 
 </details>
 
