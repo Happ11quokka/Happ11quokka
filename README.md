@@ -14,15 +14,11 @@
 <!-- NOW                                                     -->
 <!-- ══════════════════════════════════════════════════════ -->
 
-<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-working-on.svg" width="100%" alt="⚡ What I'm Working On" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-focus.svg" width="100%" alt="⚡ Focus" />
 
 `Last updated Nov 2026`
 
 - 🏢 **FDE & AX Advisor @ [Samsung Global Research](https://www.samsungsgr.com/)** (part-time via [Centrogics](https://centrogics.com/)) — Providing hands-on AI consulting and development support for researchers. Contributed to projects including a hospital logistics system, financial trend email automation, hypothesis-driven multi-agent systems, a presentation deck agent, and Japanese translation skills.
-
-- 🎯 **AI Engineer @ [GROVA Technology (HK)](https://www.aiprofita.com/)** — Building **Profita**, an AdTech AI agent that turns an App Store link into competitor research, creative briefs, AI-generated image/video/playable ads, quality checks, and ad-platform exports.
-
-- 🦾 **Undergraduate Researcher @ [Hanyang HCC Lab](https://hcc.hanyang.ac.kr/)** — First author of a **KDMS 2026 poster paper** on industrial image semantic labeling using SAM 3, RESAnything, and MLLM-based multimodal context mining. Developed an AI labeling agent and a Human-in-the-Loop label propagation workflow. Also developing a robotic automation system that translates CNC panel images and natural-language instructions into executable button-press sequences.
 
 - 🏦 **Undergraduate Researcher @ Hanyang × [EY Han Young](https://www.ey.com/ko_kr)** — Developing an AI assistant agent that analyzes banking procedure manuals and generates **as-is process maps** using locally deployed open-source models to support consulting workflows.
 

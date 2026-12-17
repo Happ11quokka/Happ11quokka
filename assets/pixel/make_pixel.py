@@ -317,7 +317,7 @@ def main():
     (HERE / "header.svg").write_text(header())
     (HERE / "hello.svg").write_text(hello())
     (HERE / "footer.svg").write_text(footer())
-    title_bar("working-on", "bolt", "WHAT I'M WORKING ON")
+    title_bar("focus", "bolt", "FOCUS")
     title_bar("gym", "medal", "GYM CHALLENGE", "도장깨기", toggle=True)
     title_bar("stack", "bag", "TECH STACK", "14 DOMAINS", toggle=True)
     title_bar("experience", "case", "EXPERIENCE", "SGR · GROVA · HCC LAB · PERCH · QUANT LAB", toggle=True)
