@@ -16,7 +16,7 @@
 
 <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-focus.svg" width="100%" alt="⚡ Focus" />
 
-`Last updated Nov 2026`
+`Last updated Dec 2026`
 
 - 🏢 **FDE & AX Advisor @ [Samsung Global Research](https://www.samsungsgr.com/)** (part-time via [Centrogics](https://centrogics.com/)) — Providing hands-on AI consulting and development support for researchers. Contributed to projects including a hospital logistics system, financial trend email automation, hypothesis-driven multi-agent systems, a presentation deck agent, and Japanese translation skills.
 
@@ -27,6 +27,8 @@
 - 🐦 **Founder @ [Perch](https://perch.ai.kr/ko)** — Redesigning the AI-powered bird care app with a stronger focus on data-driven health tracking, while developing an **ESP32-C3 smart perch scale** for automatic weight monitoring.
 
 - ☁️ **Core Team @ [ASBG at HYU](https://asbg-hyu.vercel.app/)** — Founding member of Hanyang University's AWS Student Builders Group, organizing weekly cloud study sessions and hands-on AWS workshops.
+
+- 🧩 **Open Source Contributor** — Giving back to the open-source tools I've used in my own projects. Fixed blank text silently producing a 0-byte MP3 in [edge-tts](https://github.com/rany2/edge-tts), a Python TTS library ([#566](https://github.com/rany2/edge-tts/pull/566), merged, AI-assisted).
 
 <!-- ══════════════════════════════════════════════════════ -->
 <!-- GYM CHALLENGE                                           -->
