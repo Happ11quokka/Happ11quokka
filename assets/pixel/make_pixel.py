@@ -138,6 +138,7 @@ ICONS = {
     "scroll": [".oooooo.", ".owwwwoo", ".obbbwwo", ".owwwwwo", ".obbbbwo", ".owwwwwo", ".obbbbwo", ".oooooo."],
     "trophy": ["oooooooo", "yoyyyyoy", "yoyyhyoy", ".oyyyyo.", "..oyyo..", "...oo...", "..oyyo..", ".oooooo."],
     "flag": ["o.......", "orrrrr..", "orrhrrr.", "orrrrr..", "o.......", "o.......", "o.......", "oo......"],
+    "merge": ["oo...rr.", "oo...rr.", ".b...b..", ".b..bb..", ".bbbb...", ".b......", "oo......", "oo......"],
     "pencil": ["......oo", ".....oyo", "....oyo.", "...oyo..", "..oyo...", ".onno...", "ono.....", "oo......"],
 }
 CURSOR = ["oooooooo", ".oyyyyo.", "..oyyo..", "...oo..."]
@@ -321,6 +322,7 @@ def main():
     title_bar("gym", "medal", "GYM CHALLENGE", "도장깨기", toggle=True)
     title_bar("stack", "bag", "TECH STACK", "14 DOMAINS", toggle=True)
     title_bar("experience", "case", "EXPERIENCE", "SGR · GROVA · HCC LAB · PERCH · QUANT LAB", toggle=True)
+    title_bar("oss", "merge", "OPEN SOURCE CONTRIBUTIONS", "REA · EDGE-TTS", toggle=True)
     title_bar("work", "star", "FEATURED WORK", "AGENTHAN · AS-IS AGENT · CAPSTONE · KIROTHON · ULOG · dAIso", toggle=True)
     title_bar("research", "scroll", "RESEARCH", "KDMS 2026 · APAF 2025", toggle=True)
     title_bar("awards", "trophy", "AWARDS", "NAVER CLOUD · HYUNDAI NGV · AWS KIROTHON · FORIF", toggle=True)

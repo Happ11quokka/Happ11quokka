@@ -799,6 +799,94 @@
     "icon": "github",
     "url": "https://github.com/Happ11quokka/motor-sticker-detection"
    }
+  ],
+  "rea": [
+   {
+    "label": "PR #23962",
+    "color": "#181717",
+    "icon": "github",
+    "url": "https://github.com/morluto/rea/pull/23962"
+   },
+   {
+    "label": "509k+ Stars",
+    "color": "#C9971C",
+    "icon": null,
+    "url": "https://github.com/morluto/rea"
+   },
+   {
+    "label": "Root Cause Analysis",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Binary Analysis",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Regression Testing",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Ghidra",
+    "color": "#1C5FA8",
+    "icon": null,
+    "url": "https://github.com/NationalSecurityAgency/ghidra"
+   },
+   {
+    "label": "TypeScript",
+    "color": "#3178C6",
+    "icon": "typescript",
+    "url": "https://www.typescriptlang.org"
+   }
+  ],
+  "edgetts": [
+   {
+    "label": "PR #566",
+    "color": "#181717",
+    "icon": "github",
+    "url": "https://github.com/rany2/edge-tts/pull/566"
+   },
+   {
+    "label": "12k+ Stars",
+    "color": "#C9971C",
+    "icon": null,
+    "url": "https://github.com/rany2/edge-tts"
+   },
+   {
+    "label": "Root Cause Analysis",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Error Handling",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Regression Testing",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Python",
+    "color": "#3776AB",
+    "icon": "python",
+    "url": "https://www.python.org"
+   },
+   {
+    "label": "pytest",
+    "color": "#0A9EDC",
+    "icon": "pytest",
+    "url": "https://pytest.org"
+   }
   ]
  },
  "icons": {

@@ -28,7 +28,7 @@
 
 - ☁️ **Core Team @ [ASBG at HYU](https://asbg-hyu.vercel.app/)** — Founding member of Hanyang University's AWS Student Builders Group, organizing weekly cloud study sessions and hands-on AWS workshops.
 
-- 🧩 **Open Source Contributor** — Giving back to the open-source tools I've used in my own projects. Fixed blank text silently producing a 0-byte MP3 in [edge-tts](https://github.com/rany2/edge-tts), a Python TTS library ([#566](https://github.com/rany2/edge-tts/pull/566), merged, AI-assisted).
+- 🧩 **Open Source** — Fixing bugs at the root in tools I use: disabled Ghidra analyzers that still ran on seeded functions in [REA](https://github.com/morluto/rea) ([#23962](https://github.com/morluto/rea/pull/23962)), and blank text silently producing a 0-byte MP3 in [edge-tts](https://github.com/rany2/edge-tts) ([#566](https://github.com/rany2/edge-tts/pull/566)). Both merged, AI-assisted.
 
 <!-- ══════════════════════════════════════════════════════ -->
 <!-- GYM CHALLENGE                                           -->
@@ -214,6 +214,62 @@
 - <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/newspaper.svg" height="14" align="top" alt=""> &nbsp;**GPT news-sentiment strategy** — scored **~500K Maeil Business articles** (2022.01–2025.03) with GPT-4.1 Nano, mapped each article to its listed stock, and joined the result to FnGuide daily prices
 - <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/chart-no-axes-combined.svg" height="14" align="top" alt=""> &nbsp;**Market-neutral long-short backtest** — daily-rebalanced portfolio, long on positive-sentiment stocks and short on negative, with entry and exit set by publication window (PRE / IN / AFTER / DAY-OFF)
 - <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/file-text.svg" height="14" align="top" alt=""> &nbsp;**APAF 2025 paper, 2nd author** — **+11.91%** cumulative return, Sharpe 0.38, against **KOSPI −14.43%** over the same period
+
+</details>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- OPEN SOURCE CONTRIBUTIONS                               -->
+<!-- ══════════════════════════════════════════════════════ -->
+
+<details>
+<summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-oss.svg" width="95%" align="absmiddle" alt="🧩 Open Source Contributions — REA · edge-tts" /></summary>
+<br/>
+
+### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/rea.png" height="32" align="center" alt="" /> Disabled Ghidra analyzers still ran on seeded functions — REA
+
+<p>
+<a href="https://github.com/morluto/rea/pull/23962"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/rea-1.svg" height="26" width="105" alt="PR #23962" /></a>
+<a href="https://github.com/morluto/rea"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/rea-2.svg" height="26" width="97" alt="509k+ Stars" /></a>
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/rea-3.svg" height="26" width="148" alt="Root Cause Analysis" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/rea-4.svg" height="26" width="114" alt="Binary Analysis" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/rea-5.svg" height="26" width="143" alt="Regression Testing" />
+<a href="https://github.com/NationalSecurityAgency/ghidra"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/rea-6.svg" height="26" width="56" alt="Ghidra" /></a>
+<a href="https://www.typescriptlang.org"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/rea-7.svg" height="26" width="106" alt="TypeScript" /></a>
+</p>
+
+`PR merged · Dec 2026` · `Ghidra integration pipeline`
+
+> **REA (Reverse Engineer Anything)** lets coding agents reverse engineer apps down to the binary. When a session supplied its own function list (seeds), analyzers the user had turned off still ran on those functions, while REA reported them as disabled.
+
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/search.svg" height="14" align="top" alt=""> &nbsp;**Root cause analysis** — a scheduling-order bug: Ghidra checks whether an analyzer is enabled when it *queues* work, not when it runs it. Seeds were applied first, so the runs were already queued by the time the analyzers were turned off. The fix applies every analyzer setting before the seeds
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/cpu.svg" height="14" align="top" alt=""> &nbsp;**Binary analysis** — found it on a large IL2CPP Mach-O, where thread dumps showed a disabled analyzer still running. Confirmed it on a **300-function fixture** with real Ghidra 12.2 and 12.1.4: all three analyzers I disabled ran before the fix, none after
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/circle-check.svg" height="14" align="top" alt=""> &nbsp;**Regression testing** — a launcher test pins the script order, and an end-to-end check reads Ghidra's own analyzer timings to prove a disabled analyzer never ran. Both fail on the old order
+
+**[View PR #23962 →](https://github.com/morluto/rea/pull/23962)**
+
+---
+
+### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/edge-tts.png" height="32" align="center" alt="" /> Blank text silently produced a 0-byte MP3 — edge-tts
+
+<p>
+<a href="https://github.com/rany2/edge-tts/pull/566"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-1.svg" height="26" width="88" alt="PR #566" /></a>
+<a href="https://github.com/rany2/edge-tts"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-2.svg" height="26" width="86" alt="12k+ Stars" /></a>
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-3.svg" height="26" width="148" alt="Root Cause Analysis" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-4.svg" height="26" width="108" alt="Error Handling" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-5.svg" height="26" width="143" alt="Regression Testing" />
+<a href="https://www.python.org"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-6.svg" height="26" width="79" alt="Python" /></a>
+<a href="https://pytest.org"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-7.svg" height="26" width="76" alt="pytest" /></a>
+</p>
+
+`PR merged · Dec 2026` · `Python text-to-speech library & CLI`
+
+> Empty or whitespace-only text finished with exit code 0, no error and an empty audio file, so a failed job looked like a successful one.
+
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/search.svg" height="14" align="top" alt=""> &nbsp;**Root cause analysis** — text splitting drops blank chunks, so `stream()` had nothing to send and returned early. The existing "no audio" check only ran after a request, so it was never reached
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/shield.svg" height="14" align="top" alt=""> &nbsp;**Error handling** — `stream()` now raises `NoAudioReceived` with a clear message. The sync API, `save()` and the CLI all go through it, so one fix covers every entry point
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/circle-check.svg" height="14" align="top" alt=""> &nbsp;**Regression testing** — new cases for empty, whitespace-only and control-character text fail without the fix and check that no connection is opened. Full suite passes on **Python 3.9 – 3.14**
+
+**[View PR #566 →](https://github.com/rany2/edge-tts/pull/566)**
 
 </details>
 
