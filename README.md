@@ -28,7 +28,7 @@
 
 - ☁️ **Core Team @ [ASBG at HYU](https://asbg-hyu.vercel.app/)** — Founding member of Hanyang University's AWS Student Builders Group, organizing weekly cloud study sessions and hands-on AWS workshops.
 
-- 🧩 **Open Source** — Fixing bugs at the root in tools I use: disabled Ghidra analyzers that still ran on seeded functions in [REA](https://github.com/morluto/rea) ([#23962](https://github.com/morluto/rea/pull/23962)), and blank text silently producing a 0-byte MP3 in [edge-tts](https://github.com/rany2/edge-tts) ([#566](https://github.com/rany2/edge-tts/pull/566)). Both merged, AI-assisted.
+- 🧩 **Open Source** — Fixing bugs at the root in tools I use: disabled Ghidra analyzers that still ran on seeded functions in [REA](https://github.com/morluto/rea) ([#23962](https://github.com/morluto/rea/pull/23962)), blank text silently producing a 0-byte MP3 in [edge-tts](https://github.com/rany2/edge-tts) ([#566](https://github.com/rany2/edge-tts/pull/566)), and wrong morpheme positions in the Korean tokenizer [kiwipiepy](https://github.com/bab2min/kiwipiepy) ([#251](https://github.com/bab2min/kiwipiepy/pull/251)). All merged, AI-assisted.
 
 <!-- ══════════════════════════════════════════════════════ -->
 <!-- GYM CHALLENGE                                           -->
@@ -222,7 +222,7 @@
 <!-- ══════════════════════════════════════════════════════ -->
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-oss.svg" width="95%" align="absmiddle" alt="🧩 Open Source Contributions — REA · edge-tts" /></summary>
+<summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-oss.svg" width="95%" align="absmiddle" alt="🧩 Open Source Contributions — REA · edge-tts · kiwipiepy" /></summary>
 <br/>
 
 ### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/rea.png" height="32" align="center" alt="" /> Disabled Ghidra analyzers still ran on seeded functions — REA
@@ -261,7 +261,7 @@
 <a href="https://pytest.org"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/edgetts-7.svg" height="26" width="76" alt="pytest" /></a>
 </p>
 
-`PR merged · Dec 2026` · `Python text-to-speech library & CLI`
+`PR merged · Dec 2026` · `Shipped in 7.4.3` · `Python text-to-speech library & CLI`
 
 > Empty or whitespace-only text finished with exit code 0, no error and an empty audio file, so a failed job looked like a successful one.
 
@@ -270,6 +270,30 @@
 - <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/circle-check.svg" height="14" align="top" alt=""> &nbsp;**Regression testing** — new cases for empty, whitespace-only and control-character text fail without the fix and check that no connection is opened. Full suite passes on **Python 3.9 – 3.14**
 
 **[View PR #566 →](https://github.com/rany2/edge-tts/pull/566)**
+
+---
+
+### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/kiwipiepy.png" height="32" align="center" alt="" /> Custom words got the wrong morpheme positions — kiwipiepy
+
+<p>
+<a href="https://github.com/bab2min/kiwipiepy/pull/251"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/kiwi-1.svg" height="26" width="85" alt="PR #251" /></a>
+<a href="https://github.com/bab2min/kiwipiepy"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/kiwi-2.svg" height="26" width="89" alt="400+ Stars" /></a>
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/kiwi-3.svg" height="26" width="148" alt="Root Cause Analysis" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/kiwi-4.svg" height="26" width="143" alt="Regression Testing" />
+<img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/kiwi-5.svg" height="26" width="76" alt="CI Triage" />
+<a href="https://github.com/bab2min/Kiwi"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/kiwi-6.svg" height="26" width="91" alt="Korean NLP" /></a>
+<a href="https://www.python.org"><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/chips/kiwi-7.svg" height="26" width="79" alt="Python" /></a>
+</p>
+
+`PR merged · Dec 2026` · `Python API for the Kiwi Korean morphological analyzer`
+
+> Registering `신한은행은` as `신한은행` + `은` gave the particle `은` the span 2–5, starting inside the bank's name, instead of 4–5. Anything that maps tokens back to the source text got the wrong span.
+
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/search.svg" height="14" align="top" alt=""> &nbsp;**Root cause analysis** — when positions are omitted, each morpheme is searched for in the word from left to right. The next search resumed from the *start* of the previous morpheme instead of its end, so it matched the `은` inside `신한은행`. A one-line fix moves the cursor past the previous morpheme
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/circle-check.svg" height="14" align="top" alt=""> &nbsp;**Regression testing** — added this word to the existing test, checking the form and span of both tokens. It fails without the fix
+- <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/cpu.svg" height="14" align="top" alt=""> &nbsp;**CI triage** — the PR went red in a later compatibility step. Traced it to `tokenizers` 1.x breaking an old `transformers` release, showed that another open PR failed the same way, and suggested a version cap. The maintainer agreed it was unrelated and merged
+
+**[View PR #251 →](https://github.com/bab2min/kiwipiepy/pull/251)**
 
 </details>
 

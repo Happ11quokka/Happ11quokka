@@ -887,6 +887,50 @@
     "icon": "pytest",
     "url": "https://pytest.org"
    }
+  ],
+  "kiwi": [
+   {
+    "label": "PR #251",
+    "color": "#181717",
+    "icon": "github",
+    "url": "https://github.com/bab2min/kiwipiepy/pull/251"
+   },
+   {
+    "label": "400+ Stars",
+    "color": "#C9971C",
+    "icon": null,
+    "url": "https://github.com/bab2min/kiwipiepy"
+   },
+   {
+    "label": "Root Cause Analysis",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Regression Testing",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "CI Triage",
+    "color": "#002856",
+    "icon": null,
+    "url": null
+   },
+   {
+    "label": "Korean NLP",
+    "color": "#4D7C0F",
+    "icon": null,
+    "url": "https://github.com/bab2min/Kiwi"
+   },
+   {
+    "label": "Python",
+    "color": "#3776AB",
+    "icon": "python",
+    "url": "https://www.python.org"
+   }
   ]
  },
  "icons": {
