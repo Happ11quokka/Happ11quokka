@@ -149,7 +149,7 @@ Apps published on my App Store account. **[See them all →](https://apps.apple.
 <summary><img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/pixel/title-work.svg?v=2" width="95%" align="absmiddle" alt="🌟 Featured Work — Rolling Paper · AgentHan · Perch · As-Is Process Agent · Capstone · KIROTHON Store · Ulog · dAIso · HARU · more" /></summary>
 <br/>
 
-### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/icons/lucide/pen-line.svg" height="32" align="center" alt="" /> A New Year in One Line (한 줄로 그리는 새해) — Interactive 3D rolling paper
+### <img src="https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/badges/mois.png" height="32" align="center" alt="" /> A New Year in One Line (한 줄로 그리는 새해) — Interactive 3D rolling paper
 
 `Solo project` · `Design, frontend, backend & deployment` · `Dec 2026` · `Entry for the Youth Public AX Supporters campaign`
 
