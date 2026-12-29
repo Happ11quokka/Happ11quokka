@@ -22,22 +22,22 @@ RAW = "https://raw.githubusercontent.com/Happ11quokka/Happ11quokka/main/assets/b
 A, C, G = "active", "cleared", "trophy"
 # slug, link, name, role, year, status, prize
 BADGES = [
-    ("perch", "https://apps.apple.com/us/app/%ED%8D%BC%EC%B9%98%EC%BC%80%EC%96%B4/id6758549078?l=ko", "Perch", "Founder · App & Smart Scale", "2025", A, None),
+    ("perch", "https://apps.apple.com/us/app/%ED%8D%BC%EC%B9%98%EC%BC%80%EC%96%B4/id6758549078?l=ko", "Perch", "Founder · App & Smart Scale", "2025", C, None),
     ("hanyang-quant", "https://github.com/Happ11quokka/StockNewsEstimator", "Hanyang Quant Lab", "Research Intern · APAF 2025", "2025", C, None),
     ("nexon", "https://kr-newsroom.nexon.com/press-center/3399289", "Nexon HelloMate", "Coding Mentor", "2025", C, None),
     ("lg-haru", "https://github.com/Happ11quokka/SWE-G04-SPACE", "HARU × LG Electronics", "IC-PBL · iOS / watchOS", "2025", C, None),
     ("kople", "https://github.com/Happ11quokka/koplegame", "Kople Game", "Real-time PWA Game", "2025", C, None),
     ("hyundai-daiso", "https://github.com/Happ11quokka/hyu-ngv-manufacturing-ai-agent", "dAIso × Hyundai NGV", "Manufacturing AI Agent", "2026", G, "GRAND PRIZE"),
-    ("profita", "https://www.aiprofita.com", "GROVA Technology", "AI Engineer · Profita", "2026", A, None),
+    ("profita", "https://www.aiprofita.com", "GROVA Technology", "AI Engineer · Profita", "2026", C, None),
     ("lg-aimers", "https://github.com/Happ11quokka/lg-aimers8-llm-compression", "LG Aimers 8th", "LLM Compression", "2026", C, None),
     ("aws-kirothon", "https://github.com/Happ11quokka/hackathon-store", "AWS KIROTHON", "Kiro Hackathon", "2026", G, "EXCELLENCE"),
     ("hyu-agentic-rag", "https://github.com/Happ11quokka/agentic-rag", "Capstone · Agentic RAG", "Speculative Retrieval", "2026", C, None),
     ("kakao-ulog", "https://github.com/Happ11quokka/kakao_impact", "Ulog × Kakao Impact", "Backend & AI", "2026", C, None),
-    ("hcc", "https://hcc.hanyang.ac.kr/", "Hanyang HCC Lab", "Undergraduate Researcher", "2026", A, None),
+    ("hcc", "https://hcc.hanyang.ac.kr/", "Hanyang HCC Lab", "Undergraduate Researcher", "2026", C, None),
     ("asbg", "https://www.credly.com/badges/99ddc943-1d93-48bc-8511-415eb236ccd4", "ASBG @ HYU", "AWS Builders · Core Team", "2026", A, None),
-    ("sgr", "https://www.samsungsgr.com", "Samsung Global Research", "FDE & AX Advisor", "2026", A, None),
+    ("sgr", "https://www.samsungsgr.com", "Samsung Global Research", "FDE & AX Advisor", "2026", C, None),
     ("ey", "https://www.ey.com/ko_kr", "Hanyang × EY Han Young", "Undergraduate Researcher", "2026", A, None),
-    ("mois", "https://www.mois.go.kr", "Korea MOIS", "Youth Public AX Supporter", "2026", A, None),
+    ("mois", "https://www.mois.go.kr", "Korea MOIS", "Youth Public AX Supporter", "2026", C, None),
     ("agenthan-ncp", "https://github.com/Happ11quokka/AgentHan", "AgentHan × NAVER Cloud", "AI Phone Order · RAG · NCP", "2026", G, "2ND PRIZE"),
 ]
 

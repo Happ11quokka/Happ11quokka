@@ -139,6 +139,7 @@ ICONS = {
     "trophy": ["oooooooo", "yoyyyyoy", "yoyyhyoy", ".oyyyyo.", "..oyyo..", "...oo...", "..oyyo..", ".oooooo."],
     "flag": ["o.......", "orrrrr..", "orrhrrr.", "orrrrr..", "o.......", "o.......", "o.......", "oo......"],
     "merge": ["oo...rr.", "oo...rr.", ".b...b..", ".b..bb..", ".bbbb...", ".b......", "oo......", "oo......"],
+    "phone": [".oooooo.", ".obbbbo.", ".obyybo.", ".obyybo.", ".obbbbo.", ".obbbbo.", ".owoowo.", ".oooooo."],
     "pencil": ["......oo", ".....oyo", "....oyo.", "...oyo..", "..oyo...", ".onno...", "ono.....", "oo......"],
 }
 CURSOR = ["oooooooo", ".oyyyyo.", "..oyyo..", "...oo..."]
@@ -225,7 +226,7 @@ def drift(content, dist, dur):
 # ── pieces ─────────────────────────────────────────────────
 def header():
     W, H = 1200, 320
-    title, sub = "HI, I'M DONGHYUN", "AI ENGINEER · SOFTWARE ENGINEER · SINGULARITY MAKER"
+    title, sub = "HI, I'M DONGHYUN", "CURIOUS BY NATURE · CREATIVE BY CHOICE · BUILDER AT HEART"
     body = [sky(W, 260, 260 / len(SKY))]
     body.append(drift(cloud(40, 34) + cloud(1000, 60, 5), 30, "14s"))
     body.append(drift(cloud(1060, 24, 4), -24, "18s"))
@@ -233,7 +234,7 @@ def header():
     body.append(hills(W, 252, HILL_F, 32, [24, 32, 40, 32, 24, 20, 28, 36, 28, 22], 3))
     body.append(ground(W, 252, 68))
     body.append(text(600, 104, title, 66, "#FFFFFF", bold=True, anchor="middle", shadow=NAVY))
-    body.append(text(600, 146, sub, 22, "#FFFFFF", anchor="middle", shadow=NAVY))
+    body.append(text(600, 144, sub, 20, "#FFFFFF", anchor="middle", shadow=NAVY))
     body.append(bob(sprite(QUOKKA, QUOKKA_C, 6, 162, 252 - 17 * 6)))
     # speech bubble
     body.append(pixel_frame(256, 160, 84, 50, "#FFFFFF", p=4))
@@ -242,15 +243,15 @@ def header():
     body.append(bob(sprite(LION, LION_C, 6, 950, 252 - 16 * 6), dy=-3, dur="1.4s"))
     body.append(bob(sprite(BIRD, BIRD_C, 5, 968, 252 - 16 * 6 - 12 * 5 + 10), dy=-8, dur="0.9s"))
     css = fonts(regular_text=sub, bold_text=title + "HI!")
-    return svg(W, H, "\n".join(body), css, "Hi, I'm Donghyun — AI Engineer · Software Engineer · Singularity Maker")
+    return svg(W, H, "\n".join(body), css, "Hi, I'm Donghyun — Curious by nature · Creative by choice · Builder at heart")
 
 
 def hello():
     W = 1200
     l1 = "Hi, I'm DONGHYUN!"
-    lines = ["People tell me I get a little too into my projects. I think they're right.",
-             "I shipped a bird-care app, started building a smart perch that weighs birds,",
-             "and built AI agents for everything from ad creation to industrial image labeling."]
+    lines = ["I'm a curious quokka with too many ideas.",
+             "I like turning \"what if?\" into something people can actually use,",
+             "and I'm happiest with an unfamiliar problem and a playful experiment."]
     intro = " ".join(lines)
     room = W - 52 - 96
     size = min(25, min(25 * room / text_width(l, 25, "Galmuri11.ttf") for l in lines))
@@ -320,10 +321,11 @@ def main():
     (HERE / "footer.svg").write_text(footer())
     title_bar("focus", "bolt", "FOCUS")
     title_bar("gym", "medal", "GYM CHALLENGE", "도장깨기", toggle=True)
-    title_bar("stack", "bag", "TECH STACK", "14 DOMAINS", toggle=True)
-    title_bar("experience", "case", "EXPERIENCE", "SGR · GROVA · HCC LAB · PERCH · QUANT LAB", toggle=True)
+    title_bar("stack", "bag", "TECH STACK", "12 DOMAINS", toggle=True)
+    title_bar("experience", "case", "EXPERIENCE", "SGR · GROVA · HCC LAB · QUANT LAB", toggle=True)
     title_bar("oss", "merge", "OPEN SOURCE CONTRIBUTIONS", "REA · EDGE-TTS · KIWIPIEPY", toggle=True)
-    title_bar("work", "star", "FEATURED WORK", "AGENTHAN · AS-IS AGENT · CAPSTONE · KIROTHON · ULOG · dAIso", toggle=True)
+    title_bar("apps", "phone", "APPS", "YUTTOSS · PERCH CARE · BUS GALA · +2", toggle=True)
+    title_bar("work", "star", "FEATURED WORK", "ROLLING PAPER · AGENTHAN · PERCH · AS-IS AGENT · CAPSTONE", toggle=True)
     title_bar("research", "scroll", "RESEARCH", "KDMS 2026 · APAF 2025", toggle=True)
     title_bar("awards", "trophy", "AWARDS", "NAVER CLOUD · HYUNDAI NGV · AWS KIROTHON · FORIF", toggle=True)
     title_bar("activities", "flag", "ACTIVITIES & LEADERSHIP", "ASBG · PUBLIC AX · LG AIMERS · NEXON", toggle=True)

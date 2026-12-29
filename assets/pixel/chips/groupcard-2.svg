@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55 34" width="55" height="34">
+<title>Live</title>
+<style>@font-face{font-family:'GalmuriB';src:url(data:font/woff2;base64,d09GMgABAAAAAAM4AAwAAAAAB6gAAALrAAJm6QAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcIAZgAFQKgxSCUwE2AiQDGAsOAAQgBYcOByAbhgYRFZxtKH4mmCf/lMjQqp0ESFI5rE9/zxw8/6593pdkMDPzd7cANKqEmBKosmPVv6rEx6MkGtlToYBVWScAEtkW5HDOBsqcHBH9+wC1nLLPczm90bQbQI3fUE5szEGLx6SOmiTpgfT8ojb20kQuDXSC9rLNxhC6Rz0cw8RkyfBhRS8PAVI60hmZPHX2YmIMgPcAuKS1uaAeEoDO1FtgpVgvt3HyPkbZWCumgQD8KhbMnz2FrnRlv7njh1fBQSpAAHRXMxvoigIUoIGWaARoiWE8kBGjMHRlNpvZzn7v0e7rP/j9VX/J1xH420MAMqAVcBQ4AwAYAGqAoFCIMZlhJizMmW0laREvTcUiNkilIDWWI6TixLLY9GowqeDbPPhWqdiWig10y0iFi0liwxwJrORYlZFTyKpcMolseFgsWlssVjqvUiiJMpuZN29crXLuIbIDXgTW1f9qN20Klq68+1vX/QMkuSyyfHfdM+xgdnW8GReq/5xrHqL/qpPopjptUULXquzYcVXFvxLXE1UpOOfcrQFAALXlR8944uR1tdH/Y23uAHx+9rMzwLcV5R4AM9vMBjIAQOALOGZWOjMbeSy7LSH/1EPQXUFK8RgECJlMDQAFb2rkHRoxCbALFAgd2QVFwWloBnJ20jgRsI8KIR1lOCKmy2Ik9JbLsPSU55NZQ85J+YqCoWoXGmhSN9FIrB5MtjLp1teZhHa9TCshQyiRMnRa7XH9KHX6/6HJ4D7V6gTMhXw/Up7FVtr/1KAsLh+RZUdatduwcS36YSKykO40eq3O9P267ach6jr5L1cHynUArdINie2LQbRdw+jURibzdXKWsojnPGi0YLf/39+er/v+8Us0XoEPpC4ANBpqRNlqnwYJi/Bql28Ubl2WYSg+mDSbL1D6yTQBXgUZBoIE+TBJNJHXZ4kSYWtJ6osUkpK6EEo65nu+wdNjDhzip28xntKFKegGuJMJrRfXcLWo270limzLX6Y=) format('woff2');}</style>
+<path fill="#1F7236" d="M3,3 H52 V6 H55 V31 H52 V34 H3 V31 H0 V6 H3 Z"/>
+<path fill="#2DA44E" d="M3,0 H52 V3 H55 V28 H52 V31 H3 V28 H0 V3 H3 Z"/>
+<text x="10" y="21" font-family="GalmuriB" font-size="16" fill="#FFFFFF" text-anchor="start">Live</text>
+</svg>

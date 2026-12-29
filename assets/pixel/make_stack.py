@@ -1,8 +1,8 @@
 """Draw the Tech Stack as a pixel 'inventory' window from stack.json.
 
 Usage: python3 assets/pixel/make_stack.py <dir with Galmuri11.ttf and Galmuri11-Bold.ttf>
-Edit assets/pixel/stack.json to change items (label, chip colour, icon key, icon colour)
-or levels (Advanced / Intermediate / Learning). Icon paths are from simple-icons (CC0).
+Edit assets/pixel/stack.json to change items (label, chip colour, icon key, icon colour).
+Skills use the navy chip, tools their brand colour. Icon paths are from simple-icons (CC0).
 Writes assets/pixel/stack.svg and prints the alt text.
 """
 import json
@@ -20,15 +20,13 @@ if len(sys.argv) > 1:
     mp.FONT_DIR = Path(sys.argv[1])
 
 DATA = json.loads((HERE / "stack.json").read_text())
-LEVELS = {"Advanced": 3, "Intermediate": 2, "Learning": 1}
 
 W = 1200
 PAD = 40
 DOM_X, DOM_W = 52, 220
-CHIP_X0, CHIP_X1 = 292, 1004
-LV_X = 1032
+CHIP_X0, CHIP_X1 = 292, 1148
 CHIP_H, CHIP_GAP, LINE_GAP = 34, 8, 8
-CHIP_FS, DOM_FS, LV_FS = 16, 20, 12
+CHIP_FS, DOM_FS = 16, 20
 ICON = 16
 LINE = "#E3D6B4"
 
@@ -81,7 +79,7 @@ def main():
     body, chars_b, chars_r = [], set(), set()
     y = PAD + 52
     # column captions
-    for x, cap, anchor in ((DOM_X, "DOMAIN", "start"), (CHIP_X0, "ITEMS", "start"), (W - PAD - 12, "LV", "end")):
+    for x, cap, anchor in ((DOM_X, "DOMAIN", "start"), (CHIP_X0, "SKILLS & TOOLS", "start")):
         body.append(mp.text(x, PAD + 30, cap, 14, mp.BLUE, bold=True, anchor=anchor))
         chars_b.update(cap)
     body.append(f'<rect x="{PAD+8}" y="{PAD+42}" width="{W-2*PAD-16}" height="4" fill="{mp.INK}"/>')
@@ -104,8 +102,7 @@ def main():
         # domain (wrap on " · ")
         dom = row["domain"]
         parts = [dom] if bold.width(dom, DOM_FS) <= DOM_W else [p.strip() for p in dom.split("·")]
-        if len(parts) == 2 and bold.width(dom, DOM_FS) > DOM_W:
-            parts[0] += " ·"
+        parts = [p + " ·" for p in parts[:-1]] + parts[-1:]
         row_h = max(block_h, len(parts) * 26)
         top = y + 12
         dy0 = top + (row_h - len(parts) * 26) / 2 + 20
@@ -127,15 +124,6 @@ def main():
                 body.append(mp.text(tx, cy + 21, it["label"], CHIP_FS, text_color(col), bold=True))
                 chars_b.update(it["label"])
             cy += CHIP_H + LINE_GAP
-        # level gauge
-        n = LEVELS.get(row["level"], 0)
-        gy = top + row_h / 2 - 14
-        for k in range(3):
-            gx = LV_X + k * 36
-            body.append(f'<rect x="{gx}" y="{gy}" width="30" height="14" fill="{mp.INK}"/>')
-            body.append(f'<rect x="{gx+3}" y="{gy+3}" width="24" height="8" fill="{"#FFC83D" if k < n else "#F3E9CF"}"/>')
-        body.append(mp.text(LV_X + 51, gy + 32, row["level"].upper(), LV_FS, mp.BLUE, bold=True, anchor="middle"))
-        chars_b.update(row["level"].upper())
         y = top + row_h + 12
         if ri < len(DATA["rows"]) - 1:
             for dx in range(PAD + 12, W - PAD - 12, 12):
@@ -143,7 +131,7 @@ def main():
     H = int(y + PAD + 4)
     frame = mp.pixel_frame(4, 4, W - 8, H - 8, mp.CREAM, p=6)
     css = mp.fonts(bold_text="".join(sorted(chars_b)))
-    alt = "Tech Stack — " + " / ".join(f'{r["domain"]} ({r["level"]}): ' + ", ".join(i["label"] for i in r["items"]) for r in DATA["rows"])
+    alt = "Tech Stack — " + " / ".join(f'{r["domain"]}: ' + ", ".join(i["label"] for i in r["items"]) for r in DATA["rows"])
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">\n'
            f'<title>{escape(alt)}</title>\n<style>{css}</style>\n{frame}\n' + "\n".join(body) + "\n</svg>\n")
     (HERE / "stack.svg").write_text(svg)

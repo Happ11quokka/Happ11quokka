@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 34" width="63" height="34">
+<title>Hono</title>
+<style>@font-face{font-family:'GalmuriB';src:url(data:font/woff2;base64,d09GMgABAAAAAAMUAAwAAAAAB2QAAALGAAJm6QAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcIAZgAEQKgmyCNAE2AiQDEAsMAAQgBYcOByAbTwYRVZw1KL5I4Km153DbL7HtREJNsITISilzqeRlRPdf73j4mvv33M0+SvKxoAg0oQNASyiBXKfCAKlOx6NCkJ0KBexbnQAw271pt4lmw7pmwWa+EPJm3tqDhezdoZtVpuXGmtn/jsTAY4DPczm9q22Brt9QTmSNzWNSR02jo7OeF61BadrzE26CZ7vQmn3Y4ngvyT4J+bcnUBpjnFi6XAa6MjQNcC0v8o30VIuiTp+we1kcd+2NL12p6hYJXAh4PJs2SscEE5zI95r5H1unfERAMSGvxQQJCQVGKgRGyqajqythgpVONI0Qx5mar83j5oqA326BEiNwEhcBGQwghJRznXF8PVjn6I3obi+jElWrjH5lrpxVxt6obDXrRaUMse977HtUHCyjakl3KMOV0atSX1F1y6JO0alU0afKZatUpmiNbnXs6CtqayF5r0p6l+P0BnR/fBGbudiV8B/koJVcXn3Ne7od1n48npyby2LCxx3xm8r5wt6dxPOYGfvvDRBI+//O2/AeWPy/W+R78OPVwO9dHoe8Nq9FDQhOqiNm7M1rBTiFPUf8U0wABFqWGgAJVg35rBC5h6MoCGMcRdLvMgozXR3NTrSc9BFtY2I+OlbGVvRMi9uoTInXo/WFPpfiF/rNTUcxaDjdwZBuejQ6yuSOvs0SRxhlnBEqoWSVodNqj+vf+p0+3BCCOwsECv+xjxWLPLTS/qeGjXT5aHi+4qzdhk3o2R9ElGfwTqPX6kzfr9t+GiKsk/9suWBhANxIQ2nZds1E2zwNTn3DRb5WjFIU8ZoHjRbs9v/72/N13z9+hYY7WA+YAAMkN2yUbedMwiy42/kbjWuWqZT0xaTZPED6R8s4cRekdIoCCZkUGqnb6jEL5ZK2XSmkTfKkpLTP93yDZ4QCOMSP32KsrVPfrjDAUowqn14j5KRvywgWoa25HQA=) format('woff2');}</style>
+<path fill="#134275" d="M3,3 H60 V6 H63 V31 H60 V34 H3 V31 H0 V6 H3 Z"/>
+<path fill="#1C5FA8" d="M3,0 H60 V3 H63 V28 H60 V31 H3 V28 H0 V3 H3 Z"/>
+<text x="10" y="21" font-family="GalmuriB" font-size="16" fill="#FFFFFF" text-anchor="start">Hono</text>
+</svg>

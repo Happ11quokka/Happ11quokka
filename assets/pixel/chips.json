@@ -1,227 +1,277 @@
 {
  "entries": {
+  "rea": [
+   {
+    "label": "PR #23962",
+    "color": "#8250DF",
+    "icon": "github",
+    "url": "https://github.com/morluto/rea/pull/23962"
+   },
+   {
+    "label": "500k+ Stars",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/morluto/rea"
+   },
+   {
+    "label": "Binary Analysis",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Root-Cause Analysis",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Regression Testing",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Ghidra",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "TypeScript",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "edgetts": [
+   {
+    "label": "PR #566",
+    "color": "#8250DF",
+    "icon": "github",
+    "url": "https://github.com/rany2/edge-tts/pull/566"
+   },
+   {
+    "label": "13k+ Stars",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/rany2/edge-tts"
+   },
+   {
+    "label": "Speech Synthesis",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Error Handling",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Regression Testing",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Python",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "pytest",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "kiwi": [
+   {
+    "label": "PR #251",
+    "color": "#8250DF",
+    "icon": "github",
+    "url": "https://github.com/bab2min/kiwipiepy/pull/251"
+   },
+   {
+    "label": "400+ Stars",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/bab2min/kiwipiepy"
+   },
+   {
+    "label": "Korean NLP",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Root-Cause Analysis",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "CI Triage",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Python",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "app-yuttoss": [
+   {
+    "label": "App Store",
+    "color": "#0D96F6",
+    "icon": "appstore",
+    "url": "https://apps.apple.com/us/app/yuttoss/id6851927627"
+   },
+   {
+    "label": "Repo",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/Happ11quokka/yutpot"
+   }
+  ],
+  "app-perch": [
+   {
+    "label": "App Store",
+    "color": "#0D96F6",
+    "icon": "appstore",
+    "url": "https://apps.apple.com/us/app/perch-care-parrot-health-log/id6758549078"
+   },
+   {
+    "label": "Repo",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/Happ11quokka/perch_care"
+   },
+   {
+    "label": "Website",
+    "color": "#2DA44E",
+    "icon": null,
+    "url": "https://perch.ai.kr/ko"
+   }
+  ],
+  "app-busgala": [
+   {
+    "label": "App Store",
+    "color": "#0D96F6",
+    "icon": "appstore",
+    "url": "https://apps.apple.com/us/app/bus-gala/id6845381111"
+   }
+  ],
+  "app-zenpanda": [
+   {
+    "label": "App Store",
+    "color": "#0D96F6",
+    "icon": "appstore",
+    "url": "https://apps.apple.com/us/app/zen-panda-sudoku/id6825605363"
+   }
+  ],
+  "app-purrdoku": [
+   {
+    "label": "App Store",
+    "color": "#0D96F6",
+    "icon": "appstore",
+    "url": "https://apps.apple.com/us/app/purrdoku/id6828069463"
+   }
+  ],
+  "groupcard": [
+   {
+    "label": "Repo",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/Happ11quokka/group_card"
+   },
+   {
+    "label": "Live",
+    "color": "#2DA44E",
+    "icon": null,
+    "url": "https://saehae-hanjul.up.railway.app/"
+   },
+   {
+    "label": "Demo",
+    "color": "#2DA44E",
+    "icon": null,
+    "url": "https://saehae-hanjul.up.railway.app/demo/"
+   },
+   {
+    "label": "Interactive 3D",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Accessibility",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "E2E Testing",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Three.js",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "TypeScript",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "Hono",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "PostgreSQL",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
   "agenthan": [
    {
     "label": "Repo",
-    "color": "#181717",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/AgentHan"
    },
    {
-    "label": "Demo",
-    "color": "#03C75A",
-    "icon": "naver",
-    "url": "https://211-233-223-99.sslip.io/?naver=0"
+    "label": "Voice Agent",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "CLOVA Speech",
-    "color": "#03C75A",
-    "icon": "naver",
-    "url": "https://www.ncloud.com/product/aiService/clovaSpeech"
+    "label": "Turn Detection",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "CLOVA Voice",
-    "color": "#03C75A",
-    "icon": "naver",
-    "url": "https://www.ncloud.com/product/aiService/clovaVoice"
-   },
-   {
-    "label": "HyperCLOVA X",
-    "color": "#03C75A",
-    "icon": "naver",
-    "url": "https://www.ncloud.com/product/aiService/clovaStudio"
-   },
-   {
-    "label": "Smart Turn ONNX",
-    "color": "#1C5FA8",
-    "icon": null,
-    "url": "https://github.com/pipecat-ai/smart-turn"
-   },
-   {
-    "label": "pgvector",
-    "color": "#4169E1",
-    "icon": "postgresql",
-    "url": "https://github.com/pgvector/pgvector"
+    "label": "Hybrid Search",
+    "color": "#002856",
+    "icon": null
    },
    {
     "label": "FastAPI",
-    "color": "#009688",
-    "icon": "fastapi",
-    "url": "https://fastapi.tiangolo.com"
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "WebSocket",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "pgvector",
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "Docker",
-    "color": "#2496ED",
-    "icon": "docker",
-    "url": "https://www.docker.com"
-   },
-   {
-    "label": "NCP",
-    "color": "#03C75A",
-    "icon": "naver",
-    "url": "https://www.ncloud.com"
-   }
-  ],
-  "sgr": [
-   {
-    "label": "Claude Code",
-    "color": "#D97757",
-    "icon": "claude",
-    "url": "https://www.anthropic.com/claude-code"
-   },
-   {
-    "label": "Agent Skills",
-    "color": "#D97757",
-    "icon": "claude",
-    "url": "https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview"
-   },
-   {
-    "label": "MCP",
-    "color": "#000000",
-    "icon": "modelcontextprotocol",
-    "url": "https://modelcontextprotocol.io"
-   },
-   {
-    "label": "Python",
-    "color": "#3776AB",
-    "icon": "python",
-    "url": "https://www.python.org"
-   },
-   {
-    "label": "python-pptx",
     "color": "#1C5FA8",
-    "icon": null,
-    "url": "https://python-pptx.readthedocs.io"
-   },
-   {
-    "label": "AX Workshops",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   }
-  ],
-  "grova": [
-   {
-    "label": "Profita",
-    "color": "#1C5FA8",
-    "icon": null,
-    "url": "https://www.aiprofita.com"
-   },
-   {
-    "label": "TypeScript",
-    "color": "#3178C6",
-    "icon": "typescript",
-    "url": "https://www.typescriptlang.org"
-   },
-   {
-    "label": "Gemini Image",
-    "color": "#8E75B2",
-    "icon": "googlegemini",
-    "url": "https://ai.google.dev"
-   },
-   {
-    "label": "Lyria",
-    "color": "#4285F4",
-    "icon": "google",
-    "url": "https://deepmind.google/models/lyria/"
-   },
-   {
-    "label": "Seedance 2.0",
-    "color": "#3C8CFF",
-    "icon": "bytedance",
-    "url": "https://www.byteplus.com"
-   },
-   {
-    "label": "ElevenLabs",
-    "color": "#000000",
-    "icon": "elevenlabs",
-    "url": "https://elevenlabs.io"
-   },
-   {
-    "label": "FFmpeg",
-    "color": "#007808",
-    "icon": "ffmpeg",
-    "url": "https://ffmpeg.org"
-   },
-   {
-    "label": "React Flow",
-    "color": "#FF0072",
-    "icon": null,
-    "url": "https://reactflow.dev"
-   },
-   {
-    "label": "MCP",
-    "color": "#000000",
-    "icon": "modelcontextprotocol",
-    "url": "https://modelcontextprotocol.io"
-   },
-   {
-    "label": "Meta Ads",
-    "color": "#0467DF",
-    "icon": "meta",
-    "url": "https://business.meta.com"
-   },
-   {
-    "label": "AppLovin",
-    "color": "#000000",
-    "icon": null,
-    "url": "https://www.applovin.com"
-   }
-  ],
-  "hcc": [
-   {
-    "label": "HCC Lab",
-    "color": "#002856",
-    "icon": null,
-    "url": "https://hcc.hanyang.ac.kr/"
-   },
-   {
-    "label": "SAM 3",
-    "color": "#0467DF",
-    "icon": "meta",
-    "url": "https://ai.meta.com/sam3/"
-   },
-   {
-    "label": "SAM 2",
-    "color": "#0467DF",
-    "icon": "meta",
-    "url": "https://ai.meta.com/sam3/"
-   },
-   {
-    "label": "MLLM + OCR",
-    "color": "#1C5FA8",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Human-in-the-Loop",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "YOLOv8",
-    "color": "#0B23A9",
-    "icon": "ultralytics",
-    "url": "https://docs.ultralytics.com/models/yolov8/"
-   },
-   {
-    "label": "ApBot",
-    "color": "#002856",
-    "icon": null,
-    "url": "https://arxiv.org/abs/2505.20424"
-   },
-   {
-    "label": "LangGraph",
-    "color": "#1C3C3C",
-    "icon": "langgraph",
-    "url": "https://www.langchain.com/langgraph"
+    "icon": null
    }
   ],
   "perch": [
    {
     "label": "Repo",
-    "color": "#181717",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/perch_care"
    },
@@ -229,707 +279,538 @@
     "label": "App Store",
     "color": "#0D96F6",
     "icon": "appstore",
-    "url": "https://apps.apple.com/us/app/%ED%8D%BC%EC%B9%98%EC%BC%80%EC%96%B4/id6758549078?l=ko"
+    "url": "https://apps.apple.com/us/app/perch-care-parrot-health-log/id6758549078"
+   },
+   {
+    "label": "Offline-First",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "RAG",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Vision Check-up",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "IoT",
+    "color": "#002856",
+    "icon": null
    },
    {
     "label": "Flutter",
-    "color": "#02569B",
-    "icon": "flutter",
-    "url": "https://flutter.dev"
-   },
-   {
-    "label": "Hybrid AI Agent",
     "color": "#1C5FA8",
-    "icon": null,
-    "url": null
+    "icon": null
    },
    {
-    "label": "pgvector",
-    "color": "#4169E1",
-    "icon": "postgresql",
-    "url": "https://github.com/pgvector/pgvector"
-   },
-   {
-    "label": "AI Chatbot",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "ESP32-C3 Smart Scale",
-    "color": "#E7352C",
-    "icon": "espressif",
-    "url": null
-   }
-  ],
-  "quant": [
-   {
-    "label": "Repo",
-    "color": "#181717",
-    "icon": "github",
-    "url": "https://github.com/Happ11quokka/StockNewsEstimator"
-   },
-   {
-    "label": "APAF 2025",
-    "color": "#002856",
-    "icon": null,
-    "url": "https://www.kafe2023.org/bbs/reference/254"
-   },
-   {
-    "label": "GPT-4.1 Nano",
-    "color": "#412991",
-    "icon": "openai",
-    "url": "https://openai.com"
-   },
-   {
-    "label": "pandas",
-    "color": "#150458",
-    "icon": "pandas",
-    "url": "https://pandas.pydata.org"
-   },
-   {
-    "label": "Quantitative Finance",
+    "label": "FastAPI",
     "color": "#1C5FA8",
-    "icon": null,
-    "url": null
+    "icon": null
    },
    {
-    "label": "Backtesting",
-    "color": "#002856",
-    "icon": null,
-    "url": null
+    "label": "PostgreSQL",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "ESP32-C3",
+    "color": "#1C5FA8",
+    "icon": null
    }
   ],
   "eyasis": [
    {
-    "label": "Ollama",
-    "color": "#000000",
-    "icon": "ollama",
-    "url": "https://ollama.com"
+    "label": "Document AI",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "vLLM",
-    "color": "#30A2FF",
-    "icon": null,
-    "url": "https://github.com/vllm-project/vllm"
+    "label": "Structured Extraction",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "PaddleOCR-VL",
-    "color": "#0062B0",
-    "icon": null,
-    "url": "https://github.com/PaddlePaddle/PaddleOCR"
+    "label": "Process Modeling",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "Qwen3.5",
-    "color": "#615CED",
-    "icon": null,
-    "url": null
+    "label": "Human-in-the-Loop",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "Gemma 4",
-    "color": "#4285F4",
-    "icon": "google",
-    "url": "https://ai.google.dev/gemma"
-   },
-   {
-    "label": "Structured Output",
-    "color": "#1C5FA8",
-    "icon": null,
-    "url": null
+    "label": "On-Premise LLM",
+    "color": "#002856",
+    "icon": null
    },
    {
     "label": "Pydantic",
-    "color": "#E92063",
-    "icon": "pydantic",
-    "url": "https://docs.pydantic.dev"
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
-    "label": "FastAPI",
-    "color": "#009688",
-    "icon": "fastapi",
-    "url": "https://fastapi.tiangolo.com"
+    "label": "vLLM",
+    "color": "#1C5FA8",
+    "icon": null
    }
   ],
   "capstone": [
    {
     "label": "Repo",
-    "color": "#181717",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/agentic-rag"
    },
    {
-    "label": "llama.cpp",
-    "color": "#000000",
-    "icon": null,
-    "url": "https://github.com/ggml-org/llama.cpp"
+    "label": "Agentic RAG",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "Qwen3 1.7B → 14B",
-    "color": "#615CED",
-    "icon": null,
-    "url": "https://qwenlm.github.io"
+    "label": "Speculative Retrieval",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "Milvus DiskANN",
-    "color": "#00A1EA",
-    "icon": "milvus",
-    "url": "https://milvus.io"
+    "label": "Performance Profiling",
+    "color": "#002856",
+    "icon": null
    },
    {
     "label": "Qdrant",
-    "color": "#DC244C",
-    "icon": "qdrant",
-    "url": "https://qdrant.tech"
-   },
-   {
-    "label": "BGE-M3",
     "color": "#1C5FA8",
-    "icon": null,
-    "url": "https://huggingface.co/BAAI/bge-m3"
+    "icon": null
    },
    {
-    "label": "Speculative Prefetch",
+    "label": "Milvus DiskANN",
     "color": "#1C5FA8",
-    "icon": null,
-    "url": null
-   }
-  ],
-  "kople": [
-   {
-    "label": "Next.js 15",
-    "color": "#000000",
-    "icon": "nextdotjs",
-    "url": null
+    "icon": null
    },
    {
-    "label": "Firebase",
-    "color": "#DD2C00",
-    "icon": "firebase",
-    "url": null
-   },
-   {
-    "label": "Tailwind CSS",
-    "color": "#06B6D4",
-    "icon": "tailwindcss",
-    "url": null
-   },
-   {
-    "label": "GitHub",
-    "color": "#181717",
-    "icon": "github",
-    "url": "https://github.com/Happ11quokka/koplegame"
-   }
-  ],
-  "kdms": [
-   {
-    "label": "KDMS 2026 · Poster",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "First author",
-    "color": "#C9971C",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "SAM 3",
-    "color": "#0467DF",
-    "icon": "meta",
-    "url": "https://ai.meta.com/sam3/"
-   },
-   {
-    "label": "MLLM + OCR",
+    "label": "llama.cpp",
     "color": "#1C5FA8",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Human-in-the-Loop",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   }
-  ],
-  "apaf": [
-   {
-    "label": "APAF 2025",
-    "color": "#002856",
-    "icon": null,
-    "url": "https://www.kafe2023.org/bbs/reference/254"
-   },
-   {
-    "label": "Second author",
-    "color": "#C9971C",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Repo",
-    "color": "#181717",
-    "icon": "github",
-    "url": "https://github.com/Happ11quokka/StockNewsEstimator"
-   },
-   {
-    "label": "GPT-4.1 Nano",
-    "color": "#412991",
-    "icon": "openai",
-    "url": "https://openai.com"
-   },
-   {
-    "label": "Backtesting",
-    "color": "#002856",
-    "icon": null,
-    "url": null
+    "icon": null
    }
   ],
   "kirothon": [
    {
     "label": "Repo",
-    "color": "#181717",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/hackathon-store"
    },
    {
-    "label": "Kiro",
-    "color": "#9046FF",
-    "icon": "img:Kiro",
-    "url": "https://kiro.dev"
+    "label": "Spec-Driven Development",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "Next.js 16",
-    "color": "#000000",
-    "icon": "nextdotjs",
-    "url": "https://nextjs.org"
+    "label": "AI Concierge",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Serverless Design",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Next.js",
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "TypeScript",
-    "color": "#3178C6",
-    "icon": "typescript",
-    "url": "https://www.typescriptlang.org"
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
-    "label": "Amazon Bedrock",
-    "color": "#01A88D",
-    "icon": "img:Amazon Bedrock",
-    "url": "https://aws.amazon.com/bedrock/"
-   },
-   {
-    "label": "AWS Lambda",
-    "color": "#FF9900",
-    "icon": "img:AWS Lambda",
-    "url": "https://aws.amazon.com/lambda/"
-   },
-   {
-    "label": "DynamoDB",
-    "color": "#4053D6",
-    "icon": "img:DynamoDB",
-    "url": "https://aws.amazon.com/dynamodb/"
-   },
-   {
-    "label": "AWS Amplify",
-    "color": "#FF9900",
-    "icon": "img:AWS Amplify",
-    "url": "https://aws.amazon.com/amplify/"
+    "label": "AWS",
+    "color": "#1C5FA8",
+    "icon": null
    }
   ],
   "ulog": [
    {
     "label": "Repo",
-    "color": "#181717",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/kakao_impact"
    },
    {
+    "label": "LLM Classification",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Async Webhooks",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Live Analytics",
+    "color": "#002856",
+    "icon": null
+   },
+   {
     "label": "FastAPI",
-    "color": "#009688",
-    "icon": "fastapi",
-    "url": "https://fastapi.tiangolo.com"
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "PostgreSQL",
-    "color": "#4169E1",
-    "icon": "postgresql",
-    "url": "https://www.postgresql.org"
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "Redis",
-    "color": "#DC382D",
-    "icon": "redis",
-    "url": "https://redis.io"
-   },
-   {
-    "label": "Async SQLAlchemy",
-    "color": "#D71F00",
-    "icon": "sqlalchemy",
-    "url": "https://docs.sqlalchemy.org/en/20/orm/extensions/asyncio.html"
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "SSE",
     "color": "#1C5FA8",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "LLM",
-    "color": "#002856",
-    "icon": null,
-    "url": null
+    "icon": null
    }
   ],
   "daiso": [
    {
     "label": "Repo",
-    "color": "#181717",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/hyu-ngv-manufacturing-ai-agent"
    },
    {
     "label": "Demo",
-    "color": "#FFD21E",
-    "icon": "huggingface",
+    "color": "#2DA44E",
+    "icon": null,
     "url": "https://huggingface.co/spaces/promise42da/dAIso"
    },
    {
-    "label": "GPT-4o",
-    "color": "#412991",
-    "icon": "openai",
-    "url": "https://openai.com"
+    "label": "Vision-Language Agent",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "YOLO",
-    "color": "#0B23A9",
-    "icon": "ultralytics",
-    "url": "https://docs.ultralytics.com"
+    "label": "Defect Detection",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Weighted Voting",
+    "color": "#002856",
+    "icon": null
    },
    {
     "label": "Python",
-    "color": "#3776AB",
-    "icon": "python",
-    "url": "https://www.python.org"
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "OpenCV",
-    "color": "#5C3EE8",
-    "icon": "opencv",
-    "url": "https://opencv.org"
-   },
-   {
-    "label": "Roboflow",
-    "color": "#6706CE",
-    "icon": "roboflow",
-    "url": "https://roboflow.com"
-   },
-   {
-    "label": "Gradio",
-    "color": "#FF7C00",
-    "icon": "gradio",
-    "url": "https://www.gradio.app"
-   },
-   {
-    "label": "LangSmith",
-    "color": "#1C3C3C",
-    "icon": "langchain",
-    "url": "https://www.langchain.com/langsmith"
+    "color": "#1C5FA8",
+    "icon": null
    }
   ],
   "haru": [
    {
     "label": "Repo",
-    "color": "#181717",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/SWE-G04-SPACE"
    },
    {
-    "label": "SwiftUI",
-    "color": "#0071E3",
-    "icon": "swift",
-    "url": "https://developer.apple.com/xcode/swiftui/"
+    "label": "Health Sensing",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "iOS",
-    "color": "#000000",
-    "icon": "apple",
-    "url": "https://developer.apple.com/ios/"
+    "label": "Smart Home",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Human Approval",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "SwiftUI",
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "watchOS",
-    "color": "#000000",
-    "icon": "apple",
-    "url": "https://developer.apple.com/watchos/"
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
-    "label": "Supabase",
-    "color": "#3FCF8E",
-    "icon": "supabase",
-    "url": "https://supabase.com"
+    "label": "HealthKit",
+    "color": "#1C5FA8",
+    "icon": null
    },
    {
     "label": "FastAPI",
-    "color": "#009688",
-    "icon": "fastapi",
-    "url": "https://fastapi.tiangolo.com"
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "sgr": [
+   {
+    "label": "AX Consulting",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "PostgreSQL",
-    "color": "#4169E1",
-    "icon": "postgresql",
-    "url": "https://www.postgresql.org"
+    "label": "Agent Skills",
+    "color": "#002856",
+    "icon": null
    },
    {
-    "label": "XGBoost",
-    "color": "#006ACC",
+    "label": "Schema-Driven Generation",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Context Optimization",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Python",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "Playwright",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "grova": [
+   {
+    "label": "Profita",
+    "color": "#2DA44E",
     "icon": null,
-    "url": "https://xgboost.ai"
+    "url": "https://www.aiprofita.com"
+   },
+   {
+    "label": "Agent Harness",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Multi-Agent Pipeline",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Human-in-the-Loop",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Generative Media",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "TypeScript",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "React",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "SSE",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "hcc": [
+   {
+    "label": "Lab",
+    "color": "#2DA44E",
+    "icon": null,
+    "url": "https://hcc.hanyang.ac.kr/"
+   },
+   {
+    "label": "Multimodal AI",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Semantic Labeling",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Robot Task Planning",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Human-in-the-Loop",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "LangGraph",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "Python",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "quant": [
+   {
+    "label": "Repo",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/Happ11quokka/StockNewsEstimator"
+   },
+   {
+    "label": "Financial NLP",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Quantitative Research",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Backtesting",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Python",
+    "color": "#1C5FA8",
+    "icon": null
+   },
+   {
+    "label": "pandas",
+    "color": "#1C5FA8",
+    "icon": null
+   }
+  ],
+  "kdms": [
+   {
+    "label": "Multimodal Learning",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Semantic Labeling",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Visual Prompting",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Human-in-the-Loop",
+    "color": "#002856",
+    "icon": null
+   }
+  ],
+  "apaf": [
+   {
+    "label": "APAF 2025",
+    "color": "#2DA44E",
+    "icon": null,
+    "url": "https://www.kafe2023.org/bbs/reference/254"
+   },
+   {
+    "label": "Repo",
+    "color": "#24292F",
+    "icon": "github",
+    "url": "https://github.com/Happ11quokka/StockNewsEstimator"
+   },
+   {
+    "label": "Financial NLP",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Sentiment Analysis",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Backtesting",
+    "color": "#002856",
+    "icon": null
    }
   ],
   "mirae": [
    {
-    "label": "Python",
-    "color": "#3776AB",
-    "icon": "python",
-    "url": null
-   },
-   {
-    "label": "HyperCLOVA X",
-    "color": "#03C75A",
-    "icon": "naver",
-    "url": null
-   },
-   {
-    "label": "SQLite",
-    "color": "#003B57",
-    "icon": "sqlite",
-    "url": null
-   },
-   {
-    "label": "Docker",
-    "color": "#2496ED",
-    "icon": "docker",
-    "url": null
-   }
-  ],
-  "esg": [
-   {
-    "label": "Python",
-    "color": "#3776AB",
-    "icon": "python",
-    "url": null
-   },
-   {
-    "label": "Pinecone",
-    "color": "#000000",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "EXAONE",
-    "color": "#A50034",
-    "icon": "lg",
-    "url": null
-   },
-   {
-    "label": "CLIP",
-    "color": "#412991",
-    "icon": "openai",
-    "url": null
-   },
-   {
-    "label": "GitHub",
-    "color": "#181717",
-    "icon": "github",
-    "url": "https://github.com/Happ11quokka/ESG-report-KR"
+    "label": "SQL Facts + RAG",
+    "color": "#002856",
+    "icon": null
    }
   ],
   "aimers": [
    {
-    "label": "PyTorch",
-    "color": "#EE4C2C",
-    "icon": "pytorch",
-    "url": null
-   },
-   {
-    "label": "vLLM",
-    "color": "#30A2FF",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Transformers",
-    "color": "#FFD21E",
-    "icon": "huggingface",
-    "url": null
-   },
-   {
-    "label": "GitHub",
-    "color": "#181717",
+    "label": "Repo",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/lg-aimers8-llm-compression"
+   },
+   {
+    "label": "Quantization",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "LLM Serving",
+    "color": "#002856",
+    "icon": null
    }
   ],
   "motor": [
    {
-    "label": "FastAPI",
-    "color": "#009688",
-    "icon": "fastapi",
-    "url": null
-   },
-   {
-    "label": "Qwen-VL",
-    "color": "#615CED",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "vLLM",
-    "color": "#30A2FF",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Gradio",
-    "color": "#FF7C00",
-    "icon": "gradio",
-    "url": null
-   },
-   {
-    "label": "GitHub",
-    "color": "#181717",
+    "label": "Repo",
+    "color": "#24292F",
     "icon": "github",
     "url": "https://github.com/Happ11quokka/motor-sticker-detection"
+   },
+   {
+    "label": "Vision-Language QC",
+    "color": "#002856",
+    "icon": null
+   },
+   {
+    "label": "Defect Detection",
+    "color": "#002856",
+    "icon": null
    }
   ],
-  "rea": [
+  "kople": [
    {
-    "label": "PR #23962",
-    "color": "#181717",
+    "label": "Repo",
+    "color": "#24292F",
     "icon": "github",
-    "url": "https://github.com/morluto/rea/pull/23962"
+    "url": "https://github.com/Happ11quokka/koplegame"
    },
    {
-    "label": "509k+ Stars",
-    "color": "#C9971C",
-    "icon": null,
-    "url": "https://github.com/morluto/rea"
-   },
-   {
-    "label": "Root Cause Analysis",
+    "label": "Real-Time PWA",
     "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Binary Analysis",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Regression Testing",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Ghidra",
-    "color": "#1C5FA8",
-    "icon": null,
-    "url": "https://github.com/NationalSecurityAgency/ghidra"
-   },
-   {
-    "label": "TypeScript",
-    "color": "#3178C6",
-    "icon": "typescript",
-    "url": "https://www.typescriptlang.org"
-   }
-  ],
-  "edgetts": [
-   {
-    "label": "PR #566",
-    "color": "#181717",
-    "icon": "github",
-    "url": "https://github.com/rany2/edge-tts/pull/566"
-   },
-   {
-    "label": "12k+ Stars",
-    "color": "#C9971C",
-    "icon": null,
-    "url": "https://github.com/rany2/edge-tts"
-   },
-   {
-    "label": "Root Cause Analysis",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Error Handling",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Regression Testing",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Python",
-    "color": "#3776AB",
-    "icon": "python",
-    "url": "https://www.python.org"
-   },
-   {
-    "label": "pytest",
-    "color": "#0A9EDC",
-    "icon": "pytest",
-    "url": "https://pytest.org"
-   }
-  ],
-  "kiwi": [
-   {
-    "label": "PR #251",
-    "color": "#181717",
-    "icon": "github",
-    "url": "https://github.com/bab2min/kiwipiepy/pull/251"
-   },
-   {
-    "label": "400+ Stars",
-    "color": "#C9971C",
-    "icon": null,
-    "url": "https://github.com/bab2min/kiwipiepy"
-   },
-   {
-    "label": "Root Cause Analysis",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Regression Testing",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "CI Triage",
-    "color": "#002856",
-    "icon": null,
-    "url": null
-   },
-   {
-    "label": "Korean NLP",
-    "color": "#4D7C0F",
-    "icon": null,
-    "url": "https://github.com/bab2min/Kiwi"
-   },
-   {
-    "label": "Python",
-    "color": "#3776AB",
-    "icon": "python",
-    "url": "https://www.python.org"
+    "icon": null
    }
   ]
  },

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51 34" width="51" height="34">
+<title>SSE</title>
+<style>@font-face{font-family:'GalmuriB';src:url(data:font/woff2;base64,d09GMgABAAAAAAMIAAwAAAAAB0gAAAK7AAJm6QAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcIAZgAEQKglCCLgE2AiQDEAsKAAQgBYcOByAbSQYRVZTFFF8k8FQsL4+II4aotlBV9a4ODQSEfdX33nI8fM39e+5m32+SR2VFoAkdAFpix7ZTocqq0/EoCeWfCgWsyjoBYLab+RLNht2VdMGeI90QijfzSpYH+EM3q0zLjTWz/x2JgccAy5azvw9dPUYMxWqEwpV2Sy/CoLpCcYqqDKoJQzwousbi0W80YBTmjVzR0J69ZDI1GaafJ1AbY5xYulwalTI0DTAdLvK19FCLopMGsXvaH7ftjfel1C6LJAYIeD+bNkqlCSbYku8089+2TnuLgGJCXosJEhIKjFQIjJRNR6mUMMEyW5rm88PHh+Y2dwR7pr/EMJzEhTX114fIuZPxaGdCVCPK7XW0RbtVR0+d286pY2+0bWVRFK0OvG/gPSoO1tFu8Q4wdEbV19GFknoj2rpRt3bRjq4j9Y42OlOtE9aKFrFXJJlPlV9MIAfs2VSTxVTHMz3OM/XM6JEzvSBrd6b/Aokq8oD97duVDnyorwYCaf+P/RxcLf5fFvkOfH72cxy+7XIKeW1eiw4geGZoR+w1yJ5QJ/NnxL/0kGICAtlSfZDIsWHeKUSucBQFYYyjSHouoTDT5clsRMtJbzFgTMzHECtjKyrT4ibapsTzyQ7QdTG+omduOoqhhqdbGKZMDyZHLQ2jn7PEEUYZZ4RKKFll6LTa4zqf3unDDSG4s0CgcE9/rFjkoZX2PzVspMtHw/MVZ+02bELP/iCiPIN3Gr1WZ/p+3fZTF0ud/vVywcIAqJ+G0lqzJqUdGUanvuEi2zBGKfL4zoNGC3b7//3t+brvH79A4xmcBkyAAZIbNrrNnAgWwdku30jcs0yl3F1Mms0HtH40TAJnQTIhAtRlEmgi7rDHLHSXbFYK2cQbkpZbvucbPCMUwMF/+uYTS11ek6FDNJjs/m6NkJO8o61QFG/NTQA=) format('woff2');}</style>
+<path fill="#134275" d="M3,3 H48 V6 H51 V31 H48 V34 H3 V31 H0 V6 H3 Z"/>
+<path fill="#1C5FA8" d="M3,0 H48 V3 H51 V28 H48 V31 H3 V28 H0 V3 H3 Z"/>
+<text x="10" y="21" font-family="GalmuriB" font-size="16" fill="#FFFFFF" text-anchor="start">SSE</text>
+</svg>
